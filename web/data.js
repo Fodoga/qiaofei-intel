@@ -1,5 +1,411 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-11-30",
+    "season": "初冬·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "红豆薏米祛湿茶（修正品牌）",
+        "platform": "淘宝",
+        "price": "约18-30元",
+        "brand": "修正",
+        "hotReason": "祛湿养生常青款，药企品牌背书，秋冬进补前祛湿需求上升，站内销量长期靠前",
+        "image": ""
+      },
+      {
+        "name": "膳食纤维益生菌冲饮（后爱百转千回汤类）",
+        "platform": "淘宝",
+        "price": "约50-90元",
+        "brand": "后爱",
+        "hotReason": "肠道养护概念走热，中医养生群推荐带动，好评率标注高，适合女性日常调理",
+        "image": ""
+      },
+      {
+        "name": "迷你插墙负离子空气净化器",
+        "platform": "1688",
+        "price": "约30元",
+        "brand": "创普净",
+        "hotReason": "1688家电批发爆款，低价改善睡眠卖点，冬季门窗紧闭空气净化需求上升",
+        "image": ""
+      },
+      {
+        "name": "智能扫地机器人（入门款）",
+        "platform": "1688",
+        "price": "约850元",
+        "brand": "洁特美",
+        "hotReason": "1688家电批发市场推荐爆款，解放双手刚需，县城家庭升级生活品质热门",
+        "image": ""
+      },
+      {
+        "name": "香薰蜡烛礼盒（伴手礼）",
+        "platform": "1688",
+        "price": "约3.8元起批",
+        "brand": "香里藏诗",
+        "hotReason": "48小时发货、回头率33%，节日送礼氛围感刚需，低价高颜值适合批量采购",
+        "image": ""
+      },
+      {
+        "name": "保温杯女士礼盒装",
+        "platform": "京东",
+        "price": "约60-120元",
+        "brand": "米小舒",
+        "hotReason": "京东送礼搜索热销，高颜值礼盒装，送女友/送长辈实用体面，冬季保温杯需求旺",
+        "image": ""
+      },
+      {
+        "name": "勿忘我手链礼盒",
+        "platform": "京东",
+        "price": "约50-100元",
+        "brand": "",
+        "hotReason": "京东七夕/生日礼物搜索热销，精美礼盒+寓意款，200条评价，女性送礼高频选择",
+        "image": ""
+      },
+      {
+        "name": "宿舍楼梯脚踏垫",
+        "platform": "淘宝",
+        "price": "约7.9元/2米",
+        "brand": "",
+        "hotReason": "开学季宿舍好物榜单常客，10元以下高性价比，上铺学生刚需，销量稳定",
+        "image": ""
+      },
+      {
+        "name": "便携式负离子吹风机",
+        "platform": "京东",
+        "price": "约100-200元",
+        "brand": "松下",
+        "hotReason": "开学季宿舍小电器推荐榜常客，负离子护发卖点，学生与家庭女性双场景",
+        "image": ""
+      },
+      {
+        "name": "超声波迷你加湿器",
+        "platform": "淘宝",
+        "price": "约30-60元",
+        "brand": "",
+        "hotReason": "宿舍/卧室高CP值小家电，冬季干燥刚需，静音便携，学生与办公场景热销",
+        "image": ""
+      },
+      {
+        "name": "台湾桂格即食燕麦片礼盒（红黑滋养）",
+        "platform": "淘宝",
+        "price": "约40-70元",
+        "brand": "桂格",
+        "hotReason": "送妈妈/女性长辈礼品榜单推荐，十种食材红黑滋养概念，健康礼盒体面实惠",
+        "image": ""
+      },
+      {
+        "name": "桂圆红枣莲子百合冰糖雪梨组合礼盒",
+        "platform": "淘宝",
+        "price": "约50-90元",
+        "brand": "",
+        "hotReason": "送长辈养生礼盒热销，药食同源组合，秋冬润燥温补，节日送礼场景强",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "初冬温养·祛湿暖身与体面送礼周",
+      "reason": "11月末进入初冬，县城女性对祛湿温养、暖身小家电与送长辈/送家人的体面礼品需求集中；价格敏感人群偏好高性价比、48小时内发货的实用款，避开高奢与自研品类",
+      "zones": [
+        {
+          "zone": "祛湿温养食补区",
+          "products": [
+            "红豆薏米祛湿茶（修正）",
+            "膳食纤维益生菌冲饮",
+            "桂圆红枣莲子百合组合礼盒",
+            "黑糖姜枣茶"
+          ]
+        },
+        {
+          "zone": "暖身家居小电区",
+          "products": [
+            "迷你插墙负离子空气净化器",
+            "超声波迷你加湿器",
+            "便携式负离子吹风机",
+            "智能扫地机器人（入门款）"
+          ]
+        },
+        {
+          "zone": "体面送礼区",
+          "products": [
+            "保温杯女士礼盒装",
+            "香薰蜡烛伴手礼盒",
+            "台湾桂格即食燕麦片礼盒",
+            "勿忘我手链礼盒"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "红豆薏米祛湿茶（修正品牌）",
+          "platform": "淘宝",
+          "price": "约18-30元",
+          "brand": "修正",
+          "shipping": "48小时内",
+          "reason": "药企品牌背书+祛湿刚需，价格敏感友好，秋冬温养入口款，复购高",
+          "image": "https://cdn.yamibuy.net/item/4de7b6f953487aea6641e82f1a06e386_750x750.webp"
+        },
+        {
+          "name": "保温杯女士礼盒装",
+          "platform": "京东",
+          "price": "约60-120元",
+          "brand": "米小舒",
+          "shipping": "48小时内",
+          "reason": "高颜值礼盒装，送女友/送长辈体面实用，冬季保温杯需求旺，京东物流稳",
+          "image": "https://img.alicdn.com/imgextra/O1CN013TI7yd1iHl1gAgM79_!!6000000004388-2-yinhe.png_q50.jpg_.webp"
+        },
+        {
+          "name": "迷你插墙负离子空气净化器",
+          "platform": "1688",
+          "price": "约30元",
+          "brand": "创普净",
+          "shipping": "48小时内",
+          "reason": "1688家电批发爆款，低价改善睡眠卖点，冬季门窗紧闭场景刚需，性价比极高",
+          "image": "https://media.etmall.com.tw/nximg/007838/7838094/7838094_xxl.jpg?t=22438525478"
+        },
+        {
+          "name": "台湾桂格即食燕麦片礼盒（红黑滋养）",
+          "platform": "淘宝",
+          "price": "约40-70元",
+          "brand": "桂格",
+          "shipping": "48小时内",
+          "reason": "送妈妈/长辈礼品榜单推荐，健康滋养概念+知名品牌，体面不贵",
+          "image": "https://img.youzigifts.com/Upload/Img102/105706-726305021209953-5108359.jpg?_uptime=20250208183828"
+        },
+        {
+          "name": "香薰蜡烛伴手礼盒",
+          "platform": "1688",
+          "price": "约3.8元起批",
+          "brand": "香里藏诗",
+          "shipping": "48小时内",
+          "reason": "回头率33%、48小时发货，低价高颜值氛围礼，适合节日批量备货与伴手礼",
+          "image": "https://img.alicdn.com/imgextra/i4/134462510/O1CN01ri3QsF1UPdBcPJUDf_!!134462510.jpg_q50.jpg_.webp"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "淘宝",
+        "name": "红豆薏米祛湿茶（修正品牌）",
+        "link": "https://s.taobao.com/search?q=红豆薏米祛湿茶修正",
+        "price": "约18-30元",
+        "brand": "修正",
+        "shipping": "48小时内",
+        "hotReason": "药企品牌祛湿茶常青款，站内销量靠前，秋冬祛湿温养需求上升",
+        "goodKeywords": [
+          "祛湿",
+          "独立小包",
+          "味道好入口",
+          "品牌放心"
+        ],
+        "badKeywords": [
+          "偏淡"
+        ],
+        "match": true,
+        "matchReason": "药食同源祛湿食补，价格敏感友好，契合县城女性养生刚需",
+        "image": "https://cdn.yamibuy.net/item/4de7b6f953487aea6641e82f1a06e386_750x750.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "膳食纤维益生菌冲饮（后爱百转千回汤类）",
+        "link": "https://s.taobao.com/search?q=膳食纤维益生菌冲饮",
+        "price": "约50-90元",
+        "brand": "后爱",
+        "shipping": "48小时内",
+        "hotReason": "肠道养护概念走热，中医养生群推荐带动，好评率标注高",
+        "goodKeywords": [
+          "肠道通畅",
+          "独立包装",
+          "口感好"
+        ],
+        "badKeywords": [
+          "价格略高"
+        ],
+        "match": true,
+        "matchReason": "非棉品私护/肠道益生菌方向，契合女性健康养生，避开自研品类",
+        "image": "https://img.gogoshop.cloud/e4363496/gt3A8Vc51ga.jpg"
+      },
+      {
+        "platform": "1688",
+        "name": "迷你插墙负离子空气净化器",
+        "link": "https://www.1688.com/?keywords=迷你插墙负离子空气净化器",
+        "price": "约30元",
+        "brand": "创普净",
+        "shipping": "48小时内",
+        "hotReason": "1688家电批发市场推荐爆款，低价改善睡眠卖点，冬季空气净化需求上升",
+        "goodKeywords": [
+          "小巧",
+          "静音",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "功率小"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的小家电，价格极友好，适合县城家庭冬季使用",
+        "image": "https://media.etmall.com.tw/nximg/007838/7838094/7838094_xxl.jpg?t=22438525478"
+      },
+      {
+        "platform": "京东",
+        "name": "保温杯女士礼盒装",
+        "link": "https://search.jd.com/Search?keyword=保温杯女士礼盒装",
+        "price": "约60-120元",
+        "brand": "米小舒",
+        "shipping": "48小时内",
+        "hotReason": "京东送礼搜索热销，高颜值礼盒装，冬季保温杯需求旺",
+        "goodKeywords": [
+          "颜值高",
+          "保温好",
+          "礼盒体面"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "送女友/送长辈体面实用礼品，价格适中，契合节日送礼场景",
+        "image": "https://img.alicdn.com/imgextra/O1CN013TI7yd1iHl1gAgM79_!!6000000004388-2-yinhe.png_q50.jpg_.webp"
+      },
+      {
+        "platform": "京东",
+        "name": "勿忘我手链礼盒",
+        "link": "https://search.jd.com/Search?keyword=勿忘我手链礼盒",
+        "price": "约50-100元",
+        "brand": "",
+        "shipping": "48小时内",
+        "hotReason": "京东七夕/生日礼物搜索热销，精美礼盒+寓意款，200条评价",
+        "goodKeywords": [
+          "包装精美",
+          "寓意好",
+          "送女友合适"
+        ],
+        "badKeywords": [
+          "材质一般"
+        ],
+        "match": true,
+        "matchReason": "女性送礼高频选择，寓意款体面不贵，契合七夕/生日场景",
+        "image": "https://img12.360buyimg.com/n1/jfs/t1/428391/12/20660/38546/6a00030dF637e54ac/00833203200d9d9a.png"
+      },
+      {
+        "platform": "京东",
+        "name": "便携式负离子吹风机",
+        "link": "https://search.jd.com/Search?keyword=便携式负离子吹风机",
+        "price": "约100-200元",
+        "brand": "松下",
+        "shipping": "48小时内",
+        "hotReason": "开学季宿舍小电器推荐榜常客，负离子护发卖点，学生与家庭女性双场景",
+        "goodKeywords": [
+          "护发",
+          "风力足",
+          "便携"
+        ],
+        "badKeywords": [
+          "价格略高"
+        ],
+        "match": true,
+        "matchReason": "实用小家电，知名品牌背书，提升生活质量，契合女性个护需求",
+        "image": "https://images4.joy-sourcing.com/product/s480x480_jfsintlpro-000-product/t1/4294967296/720896/6207371979612/345584/6ace0178Edad759ed/42b10752b5083d5e.jpg!q70.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "超声波迷你加湿器",
+        "link": "https://s.taobao.com/search?q=超声波迷你加湿器",
+        "price": "约30-60元",
+        "brand": "",
+        "shipping": "48小时内",
+        "hotReason": "宿舍/卧室高CP值小家电，冬季干燥刚需，静音便携热销",
+        "goodKeywords": [
+          "静音",
+          "小巧",
+          "出雾细"
+        ],
+        "badKeywords": [
+          "水箱小"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的小家电，价格友好，冬季卧室刚需",
+        "image": "https://img12.360buyimg.com/n1/jfs/t1/326421/22/3482/66595/689a8298F7b24a3aa/22f61a7ababe835e.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "台湾桂格即食燕麦片礼盒（红黑滋养）",
+        "link": "https://s.taobao.com/search?q=桂格即食燕麦片礼盒",
+        "price": "约40-70元",
+        "brand": "桂格",
+        "shipping": "48小时内",
+        "hotReason": "送妈妈/女性长辈礼品榜单推荐，十种食材红黑滋养概念，健康礼盒体面实惠",
+        "goodKeywords": [
+          "品牌放心",
+          "礼盒体面",
+          "营养方便"
+        ],
+        "badKeywords": [
+          "偏甜"
+        ],
+        "match": true,
+        "matchReason": "送长辈健康食补礼盒，知名品牌，价格适中体面",
+        "image": "https://img.youzigifts.com/Upload/Img102/105706-726305021209953-5108359.jpg?_uptime=20250208183828"
+      },
+      {
+        "platform": "淘宝",
+        "name": "桂圆红枣莲子百合冰糖雪梨组合礼盒",
+        "link": "https://s.taobao.com/search?q=桂圆红枣莲子百合冰糖雪梨礼盒",
+        "price": "约50-90元",
+        "brand": "",
+        "shipping": "48小时内",
+        "hotReason": "送长辈养生礼盒热销，药食同源组合，秋冬润燥温补",
+        "goodKeywords": [
+          "组合丰富",
+          "包装体面",
+          "润燥"
+        ],
+        "badKeywords": [
+          "分量一般"
+        ],
+        "match": true,
+        "matchReason": "药食同源养生礼盒，契合送长辈/送家人场景，价格友好",
+        "image": "https://img.youzili.com/pic/105/M/435a.jpg?_uptime=20210905120233"
+      },
+      {
+        "platform": "1688",
+        "name": "香薰蜡烛伴手礼盒",
+        "link": "https://www.1688.com/?keywords=香薰蜡烛伴手礼盒",
+        "price": "约3.8元起批",
+        "brand": "香里藏诗",
+        "shipping": "48小时内",
+        "hotReason": "48小时发货、回头率33%，节日送礼氛围感刚需，低价高颜值",
+        "goodKeywords": [
+          "颜值高",
+          "香味好",
+          "便宜"
+        ],
+        "badKeywords": [
+          "燃烧时间短"
+        ],
+        "match": true,
+        "matchReason": "低价高颜值伴手礼，适合节日批量备货与送礼场景",
+        "image": "https://img.alicdn.com/imgextra/i4/134462510/O1CN01ri3QsF1UPdBcPJUDf_!!134462510.jpg_q50.jpg_.webp"
+      },
+      {
+        "platform": "1688",
+        "name": "智能扫地机器人（入门款）",
+        "link": "https://www.1688.com/?keywords=智能扫地机器人入门款",
+        "price": "约850元",
+        "brand": "洁特美",
+        "shipping": "48小时内",
+        "hotReason": "1688家电批发市场推荐爆款，解放双手刚需，县城家庭升级生活品质热门",
+        "goodKeywords": [
+          "省力",
+          "性价比高",
+          "清扫干净"
+        ],
+        "badKeywords": [
+          "噪音偏大"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的家居小家电，入门价位适合县城家庭升级",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i2/2628834716/O1CN01GiGvcT1khySZPmVG9_!!2628834716.jpg_360x360q90.jpg_.webp"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "season": "初冬·温养滋补季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
