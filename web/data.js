@@ -1,5 +1,271 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-02",
+    "season": "初冬·温养滋补季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "真空压缩袋（电动抽气款）",
+        "platform": "淘宝",
+        "price": "约19-49元",
+        "brand": "收纳博士/太力等",
+        "hotReason": "开学季与换季收纳刚需，宿舍/家庭换季衣物被子收纳热帖高频推荐，电动款省力更受女性用户欢迎",
+        "image": ""
+      },
+      {
+        "name": "宿舍电源收纳盒/带收纳插排",
+        "platform": "淘宝",
+        "price": "约15-39元",
+        "brand": "公牛/小米等",
+        "hotReason": "开学季宿舍神器榜单常客，解决电源线杂乱痛点，学生与家长共同决策购买",
+        "image": ""
+      },
+      {
+        "name": "养生壶（多功能煮茶炖煮）",
+        "platform": "淘宝",
+        "price": "约69-159元",
+        "brand": "小熊/美的等",
+        "hotReason": "冬季养生煮茶、炖煮需求上升，小家电幸福感榜单高频出现，性价比款销量稳定",
+        "image": ""
+      },
+      {
+        "name": "足浴盆（恒温加热）",
+        "platform": "淘宝",
+        "price": "约89-199元",
+        "brand": "泰昌/蓓慈等",
+        "hotReason": "入冬泡脚祛湿温养刚需，送长辈与自用双场景，小家电热帖反复推荐",
+        "image": ""
+      },
+      {
+        "name": "智能插座（远程定时）",
+        "platform": "京东",
+        "price": "约25-59元",
+        "brand": "小米/公牛等",
+        "hotReason": "提升幸福感小家电榜单常客，可让普通电器联网定时，冬季取暖设备远程控制需求上升",
+        "image": ""
+      },
+      {
+        "name": "豆浆机/破壁机（小型家用）",
+        "platform": "淘宝",
+        "price": "约99-259元",
+        "brand": "九阳/美的等",
+        "hotReason": "冬季早餐热饮需求上升，厨房小家电幸福感榜单高频，适合家庭与送长辈",
+        "image": ""
+      },
+      {
+        "name": "电炖盅/隔水炖锅",
+        "platform": "京东",
+        "price": "约79-169元",
+        "brand": "小熊/苏泊尔等",
+        "hotReason": "冬季滋补炖汤炖粥需求，养生食补场景强关联，小容量款适合县城家庭",
+        "image": ""
+      },
+      {
+        "name": "智能变色灯/氛围小夜灯",
+        "platform": "淘宝",
+        "price": "约29-99元",
+        "brand": "小米等",
+        "hotReason": "提升居家氛围与幸福感的小家电，创意小家电讨论热度高，价格友好易冲动下单",
+        "image": ""
+      },
+      {
+        "name": "自动削皮机/剥蒜器",
+        "platform": "淘宝",
+        "price": "约19-49元",
+        "brand": "无品牌/厨房小工具",
+        "hotReason": "便宜好用厨房小工具榜单推荐，减少家务提升幸福感，价格敏感人群友好",
+        "image": ""
+      },
+      {
+        "name": "即食花胶羹/滋补小碗装",
+        "platform": "淘宝",
+        "price": "约39-99元",
+        "brand": "官栈等",
+        "hotReason": "冬季女性滋补即食化趋势，小碗装便携送礼两相宜，养生食补热度持续",
+        "image": ""
+      },
+      {
+        "name": "黑芝麻核桃黑豆粉（独立小袋）",
+        "platform": "拼多多",
+        "price": "约19-39元",
+        "brand": "老金磨方等",
+        "hotReason": "药食同源冲饮冬季热销，独立小袋方便携带，女性养生与送长辈场景兼顾",
+        "image": ""
+      },
+      {
+        "name": "艾草泡脚丸/泡脚包",
+        "platform": "拼多多",
+        "price": "约9.9-29元",
+        "brand": "同仁堂/南京同仁堂等",
+        "hotReason": "冬季祛湿温养刚需，泡脚场景高频复购，价格极友好适合县城女性",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "初冬温养滋补周·暖身暖家暖心",
+      "reason": "12月初入冬，县城女性对祛湿温养、泡脚暖身、滋补冲饮需求上升，同时年末家庭团聚与送长辈场景增多，选品以温养食补+暖身小家电+体面实用礼品为主，价格敏感友好、高复购",
+      "zones": [
+        {
+          "zone": "温养祛湿·泡脚暖身",
+          "products": [
+            "艾草泡脚丸/泡脚包",
+            "足浴盆（恒温加热）",
+            "暖脚宝/电热暖脚垫"
+          ]
+        },
+        {
+          "zone": "滋补冲饮·药食同源",
+          "products": [
+            "黑芝麻核桃黑豆粉（独立小袋）",
+            "即食花胶羹（小碗装）",
+            "红枣夹核桃每日坚果混合装"
+          ]
+        },
+        {
+          "zone": "暖家小电·体面送礼",
+          "products": [
+            "养生壶（多功能煮茶炖煮）",
+            "电炖盅/隔水炖锅",
+            "智能插座（远程定时）"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "艾草泡脚丸/泡脚包",
+          "platform": "拼多多",
+          "price": "约9.9-29元",
+          "brand": "同仁堂/南京同仁堂等",
+          "shipping": "48小时内",
+          "reason": "冬季祛湿温养刚需，价格极友好、复购高，自用送长辈皆宜",
+          "image": "https://cdn.yamibuy.net/item/8787e0a528efe07aa5eaa433ba5b36ed_750x750.webp"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "淘宝",
+        "name": "真空压缩袋（电动抽气款）",
+        "link": "https://s.taobao.com/search?q=真空压缩袋电动抽气款",
+        "price": "约19-49元",
+        "brand": "收纳博士/太力等",
+        "shipping": "48小时内",
+        "hotReason": "开学季与换季收纳热帖高频推荐，电动款省力，学生与家庭换季收纳刚需",
+        "goodKeywords": [
+          "省空间",
+          "抽气快",
+          "结实耐用"
+        ],
+        "badKeywords": [
+          "易漏气"
+        ],
+        "match": true,
+        "matchReason": "换季收纳刚需，价格友好，适合县城家庭与宿舍场景",
+        "image": "https://img.alicdn.com/imgextra/i1/1833782040/O1CN01LUzSrX1QwN7VaQOHE_!!1833782040.jpg_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "宿舍电源收纳盒/带收纳插排",
+        "link": "https://s.taobao.com/search?q=宿舍电源收纳盒带收纳插排",
+        "price": "约15-39元",
+        "brand": "公牛/小米等",
+        "shipping": "48小时内",
+        "hotReason": "开学季宿舍神器榜单常客，解决电源线杂乱痛点，学生与家长共同决策",
+        "goodKeywords": [
+          "整洁",
+          "安全",
+          "容量大"
+        ],
+        "badKeywords": [
+          "线短"
+        ],
+        "match": true,
+        "matchReason": "开学季宿舍收纳刚需，价格友好，实用性强",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2904479150/O1CN016j9wMX2HSkv0IXnik_!!0-item_pic.jpg_360x360q90.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "豆浆机/破壁机（小型家用）",
+        "link": "https://s.taobao.com/search?q=小型豆浆机破壁机家用",
+        "price": "约99-259元",
+        "brand": "九阳/美的等",
+        "shipping": "48小时内",
+        "hotReason": "冬季早餐热饮需求上升，厨房小家电幸福感榜单高频，适合家庭与送长辈",
+        "goodKeywords": [
+          "细腻",
+          "好清洗",
+          "静音"
+        ],
+        "badKeywords": [
+          "噪音大"
+        ],
+        "match": true,
+        "matchReason": "冬季热饮养生场景强关联，性价比款适合县城家庭",
+        "image": "https://md.huarenstore.com/media/1200/catalog/product/p/b/pbj-a120-1_1.jpg.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "自动削皮机/剥蒜器",
+        "link": "https://s.taobao.com/search?q=自动削皮机剥蒜器",
+        "price": "约19-49元",
+        "brand": "无品牌/厨房小工具",
+        "shipping": "48小时内",
+        "hotReason": "便宜好用厨房小工具榜单推荐，减少家务提升幸福感，价格敏感人群友好",
+        "goodKeywords": [
+          "省力",
+          "好用",
+          "便宜"
+        ],
+        "badKeywords": [
+          "不耐用"
+        ],
+        "match": true,
+        "matchReason": "低价实用小工具，提升家务效率，适合价格敏感用户",
+        "image": "https://img.alicdn.com/imgextra/i1/2221286624356/O1CN01T4pWZQ1i36PndVyMK_!!2221286624356.jpg_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "智能变色灯/氛围小夜灯",
+        "link": "https://s.taobao.com/search?q=智能变色灯氛围小夜灯",
+        "price": "约29-99元",
+        "brand": "小米等",
+        "shipping": "48小时内",
+        "hotReason": "提升居家氛围与幸福感的小家电，创意小家电讨论热度高，价格友好易下单",
+        "goodKeywords": [
+          "氛围好",
+          "好看",
+          "易操作"
+        ],
+        "badKeywords": [
+          "亮度一般"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的家居好物，价格友好，适合送礼与自用",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2208110746033/O1CN014Q3tsn1uRAbUiipNd_!!2208110746033.jpg_360x360q90.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "天然成分护手霜身体乳礼盒",
+        "link": "https://s.taobao.com/search?q=天然成分护手霜身体乳礼盒",
+        "price": "约39-89元",
+        "brand": "凡士林/半亩花田等",
+        "shipping": "48小时内",
+        "hotReason": "冬季干燥护肤刚需，礼盒装适合送闺蜜与长辈，天然成分方向受女性青睐",
+        "goodKeywords": [
+          "滋润",
+          "不油腻",
+          "礼盒体面"
+        ],
+        "badKeywords": [
+          "香味浓"
+        ],
+        "match": true,
+        "matchReason": "天然护肤个护方向，冬季刚需，礼盒适合送礼场景",
+        "image": "https://img.alicdn.com/imgextra/i4/3166025673/O1CN011ETSKk1rmI2GIEijJ_!!3166025673.jpg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "season": "初冬·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
