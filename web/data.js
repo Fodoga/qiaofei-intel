@@ -1,5 +1,439 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-07",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "即热式管线饮水机（壁挂/台式）",
+        "platform": "淘宝",
+        "price": "约400-500元",
+        "brand": "奥克斯等",
+        "hotReason": "2025新款即热直饮机在淘宝家电店铺热销，夏季饮水需求高，厨房小家电趋势品",
+        "image": ""
+      },
+      {
+        "name": "智能语音茶吧机（下置水桶）",
+        "platform": "淘宝",
+        "price": "约300-600元",
+        "brand": "美菱等",
+        "hotReason": "2025新款家用/办公室茶吧机，语音控制便捷，夏季泡茶饮水两用，家电榜单常客",
+        "image": ""
+      },
+      {
+        "name": "迷你多功能电饭锅（1-2人）",
+        "platform": "淘宝",
+        "price": "约100-200元",
+        "brand": "小熊等",
+        "hotReason": "已售1万+件，小容量适合租房/学生/小家庭，厨房小电爆款",
+        "image": ""
+      },
+      {
+        "name": "石墨烯暖风机（家用节能）",
+        "platform": "淘宝",
+        "price": "约200-400元",
+        "brand": "小米米家等",
+        "hotReason": "反季囤货与南方湿冷备货，石墨烯速热概念受关注，小家电趋势品",
+        "image": ""
+      },
+      {
+        "name": "药食同源养生茶饮（红豆薏米/陈皮雪梨等）",
+        "platform": "淘宝",
+        "price": "约20-60元",
+        "brand": "同仁堂/修正等",
+        "hotReason": "新华网等报道药食同源茶饮走热，祛湿健脾配方契合盛夏养生，复购高",
+        "image": ""
+      },
+      {
+        "name": "中式养生水/代茶饮组合装",
+        "platform": "拼多多",
+        "price": "约15-40元",
+        "brand": "多品牌",
+        "hotReason": "外卖平台养生茶定价15-30元带动居家自泡需求，夏季祛湿类搜索上升",
+        "image": ""
+      },
+      {
+        "name": "香薰礼盒/永生花香皂花礼盒",
+        "platform": "京东",
+        "price": "约50-150元",
+        "brand": "包贝勒等",
+        "hotReason": "20000条评价好评97%，七夕/生日送女友闺蜜实用伴手礼，节日礼品趋势",
+        "image": ""
+      },
+      {
+        "name": "高级感手提皮质礼品盒（伴手礼包装）",
+        "platform": "1688",
+        "price": "约17-30元/个",
+        "brand": "多厂货",
+        "hotReason": "48小时发货、回头率29%，节日礼盒包装批发热，适配送礼场景",
+        "image": ""
+      },
+      {
+        "name": "多功能储物盒/桌面收纳",
+        "platform": "淘宝",
+        "price": "约20-60元",
+        "brand": "佳帮手等",
+        "hotReason": "开学季学生收纳刚需，1688源头厂货价格27-57元，性价比高",
+        "image": ""
+      },
+      {
+        "name": "高速挂腰小风扇（便携）",
+        "platform": "淘宝",
+        "price": "约30-80元",
+        "brand": "西圣等",
+        "hotReason": "开学季好物推荐清单常客，夏季户外/通勤降温刚需，学生党热购",
+        "image": ""
+      },
+      {
+        "name": "即食燕麦片礼盒（红黑滋养）",
+        "platform": "淘宝",
+        "price": "约50-100元",
+        "brand": "桂格等",
+        "hotReason": "送妈妈/女性长辈礼品清单高频，健康食补礼盒，节日送礼体面",
+        "image": ""
+      },
+      {
+        "name": "颈椎按摩/热敷靠垫（插电款）",
+        "platform": "京东",
+        "price": "约100-300元",
+        "brand": "多品牌",
+        "hotReason": "送长辈父母实用健康礼，久坐办公人群刚需，夏季空调房护颈护腰",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿温养·家人关怀周",
+      "reason": "12月初虽名义盛夏但实际湿冷交替，用户重祛湿健脾与温养；叠加七夕/送礼与开学季家人场景，主推药食同源食补、私护益生菌、体面实用家居小电与长辈关怀礼，价格敏感友好、高复购。",
+      "zones": [
+        {
+          "zone": "祛湿健脾·药食同源食补",
+          "products": [
+            "赤小豆薏米茯苓茶（独立茶包）",
+            "陈皮茯苓山药粉独立小袋",
+            "红枣桂圆枸杞养生茶组合"
+          ]
+        },
+        {
+          "zone": "女性私护·非棉品养护",
+          "products": [
+            "女性私护益生菌（蔓越莓/乳酸菌）",
+            "私护护理凝胶（温和型）",
+            "私密灸艾熏护理（非贴类）"
+          ]
+        },
+        {
+          "zone": "家人关怀·体面实用礼",
+          "products": [
+            "颈椎热敷按摩靠垫（插电礼盒）",
+            "即食燕麦片滋养礼盒",
+            "檀木按摩梳礼盒（送长辈）"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "赤小豆薏米茯苓茶（独立茶包）",
+          "platform": "拼多多",
+          "price": "约19-39元",
+          "brand": "同仁堂/修正等",
+          "shipping": "48小时内",
+          "reason": "祛湿健脾经典配方，独立茶包便携，盛夏湿重刚需，价格敏感友好、复购高",
+          "image": "https://image.hongmall.cloud/9731f9eb-426d-44e9-bf61-e61ea594e777.png"
+        },
+        {
+          "name": "女性私护益生菌（蔓越莓/乳酸菌）",
+          "platform": "淘宝",
+          "price": "约59-129元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "非棉品私护方向，女性日常菌群养护，高复购，契合目标人群健康诉求",
+          "image": "https://img.alicdn.com/imgextra/O1CN01kna9Ov258M45DgjjX_!!6000000007481-2-yinhe.png_q50.jpg_.webp"
+        },
+        {
+          "name": "颈椎热敷按摩靠垫（插电礼盒）",
+          "platform": "京东",
+          "price": "约129-299元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "送长辈父母实用健康礼，空调房护颈护腰，体面合宜不奢",
+          "image": "https://img12.360buyimg.com/n1/jfs/t1/577542/19/8143/142827/6afaf21eF5465f7be/00833203205ba486.jpg"
+        },
+        {
+          "name": "即食燕麦片滋养礼盒（红黑食材）",
+          "platform": "淘宝",
+          "price": "约49-99元",
+          "brand": "桂格等",
+          "shipping": "48小时内",
+          "reason": "送妈妈/女性长辈高频礼品，健康食补体面，节日送礼场景强",
+          "image": "https://img.youzigifts.com/Upload/Img102/105706-726305021209953-5108359.jpg?_uptime=20250208183828"
+        },
+        {
+          "name": "檀木按摩梳礼盒（送长辈）",
+          "platform": "淘宝",
+          "price": "约39-89元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "齿根倒圆护发，礼盒包装大气，七夕/送长辈走心实用，性价比高",
+          "image": "https://img.alicdn.com/imgextra/O1CN01ilKZlh22wmnFr5w6O_!!6000000007185-2-yinhe.png_q50.jpg_.webp"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "拼多多",
+        "name": "赤小豆薏米茯苓茶（独立茶包）",
+        "link": "https://mobile.yangkeduo.com/search_result.html?search_key=赤小豆薏米茯苓茶",
+        "price": "约19-39元",
+        "brand": "同仁堂/修正等",
+        "shipping": "48小时内",
+        "hotReason": "药食同源祛湿茶饮走热，新华网报道中式养生水增长，独立茶包便携复购高",
+        "goodKeywords": [
+          "祛湿",
+          "独立包装",
+          "口感好",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "味道偏淡"
+        ],
+        "match": true,
+        "matchReason": "祛湿健脾刚需，价格敏感友好，契合盛夏温养主题",
+        "image": "https://image.hongmall.cloud/9731f9eb-426d-44e9-bf61-e61ea594e777.png"
+      },
+      {
+        "platform": "淘宝",
+        "name": "陈皮茯苓山药粉独立小袋",
+        "link": "https://s.taobao.com/search?q=陈皮茯苓山药粉",
+        "price": "约29-59元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "药食同源粉剂代餐趋势，健脾祛湿配方，独立小袋方便冲饮",
+        "goodKeywords": [
+          "冲泡方便",
+          "细腻",
+          "养胃",
+          "独立小袋"
+        ],
+        "badKeywords": [
+          "偏甜"
+        ],
+        "match": true,
+        "matchReason": "药食同源食补，适合日常调养，复购属性强",
+        "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i3/2215069851855/O1CN01dIyUdW1PZdnIAhZTM_!!2215069851855.jpg_360x360q90.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "红枣桂圆枸杞养生茶组合",
+        "link": "https://s.taobao.com/search?q=红枣桂圆枸杞养生茶",
+        "price": "约25-55元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "补气血经典组合，女性养生茶饮热销，节日送礼与自用两宜",
+        "goodKeywords": [
+          "料足",
+          "香甜",
+          "气色好",
+          "包装好"
+        ],
+        "badKeywords": [
+          "枣偏小"
+        ],
+        "match": true,
+        "matchReason": "女性温养食补，价格友好，送礼自用皆宜",
+        "image": "https://img.alicdn.com/imgextra/i4/2219141742363/O1CN01vr8OOe1TKIwEc3HUD_!!4611686018427387675-2-item_pic.png_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "女性私护益生菌（蔓越莓/乳酸菌）",
+        "link": "https://s.taobao.com/search?q=女性私护益生菌",
+        "price": "约59-129元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "非棉品私护养护方向，女性菌群平衡日常养护，高复购健康品",
+        "goodKeywords": [
+          "独立包装",
+          "温和",
+          "复购",
+          "口感好"
+        ],
+        "badKeywords": [
+          "见效慢"
+        ],
+        "match": true,
+        "matchReason": "私护非棉品方向，契合女性健康诉求，避开自研品类",
+        "image": "https://img.alicdn.com/imgextra/O1CN01kna9Ov258M45DgjjX_!!6000000007481-2-yinhe.png_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "私护护理凝胶（温和型）",
+        "link": "https://s.taobao.com/search?q=私护护理凝胶",
+        "price": "约39-89元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "女性私护日常护理非棉品，温和配方受关注，复购稳定",
+        "goodKeywords": [
+          "温和",
+          "不刺激",
+          "方便",
+          "清爽"
+        ],
+        "badKeywords": [
+          "包装一般"
+        ],
+        "match": true,
+        "matchReason": "护理凝胶属允许的私护非棉品方向，匹配女性养护",
+        "image": "https://img.alicdn.com/imgextra/i4/2201279696471/O1CN01oPcJUj1xflyMVXd7q_!!2201279696471.jpg"
+      },
+      {
+        "platform": "京东",
+        "name": "颈椎热敷按摩靠垫（插电礼盒）",
+        "link": "https://search.jd.com/Search?keyword=颈椎热敷按摩靠垫",
+        "price": "约129-299元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "送长辈父母实用健康礼，久坐办公与空调房护颈刚需，礼盒装体面",
+        "goodKeywords": [
+          "热敷舒服",
+          "力度可调",
+          "送礼体面",
+          "静音"
+        ],
+        "badKeywords": [
+          "偏重"
+        ],
+        "match": true,
+        "matchReason": "家人关怀健康礼，体面实用，价格适中",
+        "image": "https://img12.360buyimg.com/n1/jfs/t1/577542/19/8143/142827/6afaf21eF5465f7be/00833203205ba486.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "即食燕麦片滋养礼盒（红黑食材）",
+        "link": "https://s.taobao.com/search?q=即食燕麦片礼盒",
+        "price": "约49-99元",
+        "brand": "桂格等",
+        "shipping": "48小时内",
+        "hotReason": "送妈妈/女性长辈礼品清单高频，健康食补礼盒，节日送礼体面",
+        "goodKeywords": [
+          "料足",
+          "健康",
+          "包装大气",
+          "冲泡方便"
+        ],
+        "badKeywords": [
+          "偏甜"
+        ],
+        "match": true,
+        "matchReason": "健康食补礼盒，送长辈体面，性价比友好",
+        "image": "https://img.youzigifts.com/Upload/Img102/105706-726305021209953-5108359.jpg?_uptime=20250208183828"
+      },
+      {
+        "platform": "淘宝",
+        "name": "檀木按摩梳礼盒（送长辈）",
+        "link": "https://s.taobao.com/search?q=檀木按摩梳礼盒",
+        "price": "约39-89元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "齿根倒圆护发，礼盒包装大气，七夕/送长辈走心实用礼品趋势",
+        "goodKeywords": [
+          "手感好",
+          "礼盒精致",
+          "按摩舒服",
+          "送人有面子"
+        ],
+        "badKeywords": [
+          "有木味"
+        ],
+        "match": true,
+        "matchReason": "体面合宜礼品，送长辈/闺蜜实用，价格友好",
+        "image": "https://img.alicdn.com/imgextra/O1CN01ilKZlh22wmnFr5w6O_!!6000000007185-2-yinhe.png_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "高速挂腰小风扇（便携）",
+        "link": "https://s.taobao.com/search?q=挂腰小风扇",
+        "price": "约30-80元",
+        "brand": "西圣等",
+        "shipping": "48小时内",
+        "hotReason": "开学季好物清单常客，夏季户外通勤降温刚需，学生党热购",
+        "goodKeywords": [
+          "风力大",
+          "轻便",
+          "续航久",
+          "静音"
+        ],
+        "badKeywords": [
+          "夹子偏紧"
+        ],
+        "match": true,
+        "matchReason": "夏季实用小物，学生/通勤人群刚需，价格敏感友好",
+        "image": "https://cbu01.alicdn.com/img/ibank/O1CN01KkYVEk280WAzK6VBk_!!2213303417870-0-cib.jpg"
+      },
+      {
+        "platform": "1688",
+        "name": "高级感手提皮质礼品盒（伴手礼包装）",
+        "link": "https://www.1688.com/?keywords=手提皮质礼品盒",
+        "price": "约17-30元/个",
+        "brand": "多厂货",
+        "shipping": "48小时内",
+        "hotReason": "48小时发货、回头率29%，节日礼盒包装批发热，适配送礼场景",
+        "goodKeywords": [
+          "质感好",
+          "发货快",
+          "性价比高",
+          "磁吸扣"
+        ],
+        "badKeywords": [
+          "有压痕"
+        ],
+        "match": true,
+        "matchReason": "节日送礼包装配套，提升礼物体面感，批发价友好",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i2/878911957/O1CN017amegvc1biG2weta_!!878911957.png_360x360q90.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "多功能储物盒/桌面收纳",
+        "link": "https://s.taobao.com/search?q=多功能储物盒桌面收纳",
+        "price": "约20-60元",
+        "brand": "佳帮手等",
+        "shipping": "48小时内",
+        "hotReason": "开学季学生收纳刚需，1688源头厂货价格27-57元，性价比高",
+        "goodKeywords": [
+          "容量大",
+          "结实",
+          "颜值高",
+          "无异味"
+        ],
+        "badKeywords": [
+          "盖子偏松"
+        ],
+        "match": true,
+        "matchReason": "开学季家居收纳实用好物，价格敏感友好",
+        "image": "https://img.alicdn.com/imgextra/i1/2264517874/O1CN01BHStlh282LYiogXKd_!!2264517874.jpg_q50.jpg_.webp"
+      },
+      {
+        "platform": "京东",
+        "name": "香薰礼盒/永生花香皂花礼盒",
+        "link": "https://search.jd.com/Search?keyword=香薰礼盒永生花",
+        "price": "约50-150元",
+        "brand": "包贝勒等",
+        "shipping": "48小时内",
+        "hotReason": "20000条评价好评97%，七夕/生日送女友闺蜜实用伴手礼，节日礼品趋势",
+        "goodKeywords": [
+          "包装精美",
+          "香味好闻",
+          "送人有面子",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "香味偏浓"
+        ],
+        "match": true,
+        "matchReason": "节日送礼体面合宜，女性向礼品，价格适中",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E9%A6%99%E8%96%B0%E7%A4%BC%E7%9B%92/%E6%B0%B8%E7%94%9F%E8%8A%B1%E9%A6%99%E7%9A%82%E8%8A%B1%E7%A4%BC%E7%9B%92%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
