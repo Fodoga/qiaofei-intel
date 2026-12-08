@@ -1,5 +1,361 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-08",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "比利时进口什锦巧克力礼盒",
+        "platform": "淘宝",
+        "price": "约60-120元",
+        "brand": "进口什锦巧克力",
+        "hotReason": "七夕/节日送礼场景驱动，进口夹心巧克力礼盒在送妈妈/女性长辈礼品榜热度高，包装体面、价格适中",
+        "image": ""
+      },
+      {
+        "name": "桂圆红枣莲子百合冰糖雪梨组合礼盒",
+        "platform": "淘宝",
+        "price": "约40-80元",
+        "brand": "桂格/养生食材组合",
+        "hotReason": "药食同源食补礼盒，红黑滋养概念契合女性养生与送长辈场景，近期礼盒类搜索热度上升",
+        "image": ""
+      },
+      {
+        "name": "香薰香皂花礼盒（永生花+礼袋）",
+        "platform": "京东",
+        "price": "约39-99元",
+        "brand": "包贝勒等",
+        "hotReason": "京东20000条评价好评97%，七夕/生日送女友闺蜜妈妈实用伴手礼，节日驱动明显",
+        "image": ""
+      },
+      {
+        "name": "药食同源祛湿茶包（五指毛桃茯苓茶）",
+        "platform": "淘宝",
+        "price": "约30-50元",
+        "brand": "农科院/养生茶品牌",
+        "hotReason": "盛夏祛湿需求强，药食同源祛湿茶在淘宝海外榜已售100+、4000+评价，女性养生渗透率高",
+        "image": ""
+      },
+      {
+        "name": "当归黄芪鸡蛋桂圆红枣红糖滋补茶汤料包",
+        "platform": "淘宝",
+        "price": "约30-60元",
+        "brand": "药食同源滋补品牌",
+        "hotReason": "气血滋补类药食同源汤料包，契合女性温养与送长辈，近期养生茶饮低糖轻养生趋势带动",
+        "image": ""
+      },
+      {
+        "name": "高速挂腰小风扇（便携）",
+        "platform": "淘宝",
+        "price": "约30-70元",
+        "brand": "西圣等",
+        "hotReason": "开学季+盛夏高温，学生党/通勤便携降温刚需，开学好物榜单高频出现",
+        "image": ""
+      },
+      {
+        "name": "九阳全玻璃沸萃养生壶",
+        "platform": "京东",
+        "price": "约200-260元",
+        "brand": "九阳",
+        "hotReason": "小家电榜单高频推荐，煮茶炖煮一机多用，契合养生煮茶与家庭使用，性价比款销量稳",
+        "image": ""
+      },
+      {
+        "name": "多功能料理锅（一锅多用）",
+        "platform": "淘宝",
+        "price": "约150-300元",
+        "brand": "国货小家电",
+        "hotReason": "提升生活质量小家电趋势，一锅多用适合县城家庭，空气炸锅/料理锅销量大幅增长",
+        "image": ""
+      },
+      {
+        "name": "即热式饮水机（台式）",
+        "platform": "京东",
+        "price": "约150-300元",
+        "brand": "国货小家电",
+        "hotReason": "随时喝温水，养生与家庭场景刚需，小家电幸福感榜单推荐，价格敏感友好",
+        "image": ""
+      },
+      {
+        "name": "宿舍桌面收纳/书架（四层落地）",
+        "platform": "淘宝",
+        "price": "约50-120元",
+        "brand": "摩瑞迪等",
+        "hotReason": "开学季宿舍布置刚需，桌面收纳减少堆积，学生党平价好物榜单高频",
+        "image": ""
+      },
+      {
+        "name": "智能扫地机器人（入门款）",
+        "platform": "1688",
+        "price": "约300-600元",
+        "brand": "入门国货",
+        "hotReason": "解放双手清洁利器，小家电销量增长，县城家庭提升生活质量入门选择",
+        "image": ""
+      },
+      {
+        "name": "艾草泡脚丸/泡脚包",
+        "platform": "拼多多",
+        "price": "约15-35元",
+        "brand": "养生足浴品牌",
+        "hotReason": "祛湿温养季刚需，泡脚养生复购高，价格敏感友好，家庭共享场景强",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿温养·七夕送长辈体面礼",
+      "reason": "12月虽名义盛夏但临近节日送礼与开学季尾声，选品聚焦祛湿温养食补（药食同源茶饮/泡脚）、女性私护非棉品、以及送妈妈长辈的体面平价礼盒与小家电，兼顾价格敏感与高复购",
+      "zones": [
+        {
+          "zone": "祛湿温养食补专区",
+          "products": [
+            "五指毛桃茯苓祛湿茶包",
+            "当归黄芪红枣桂圆滋补汤料包",
+            "艾草泡脚丸",
+            "红豆薏米芡实茶"
+          ]
+        },
+        {
+          "zone": "送妈妈长辈体面礼专区",
+          "products": [
+            "进口什锦巧克力礼盒",
+            "桂圆红枣莲子百合组合礼盒",
+            "香薰香皂花礼盒",
+            "中老年护膝保暖套装"
+          ]
+        },
+        {
+          "zone": "提升生活质感小家电专区",
+          "products": [
+            "九阳全玻璃养生壶",
+            "台式即热饮水机",
+            "多功能料理锅",
+            "入门智能扫地机器人"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "五指毛桃茯苓祛湿茶包",
+          "platform": "淘宝",
+          "price": "约30-50元",
+          "brand": "农科院/养生茶品牌",
+          "shipping": "48小时内",
+          "reason": "盛夏祛湿刚需，药食同源独立茶包复购高，女性养生渗透率高，价格敏感友好",
+          "image": "https://cdn.yamibuy.net/item/809b69052757cfcfb0991a76cf92aeeb_0x0.webp"
+        },
+        {
+          "name": "进口什锦巧克力礼盒",
+          "platform": "淘宝",
+          "price": "约60-120元",
+          "brand": "进口什锦巧克力",
+          "shipping": "48小时内",
+          "reason": "七夕/节日送妈妈长辈体面礼，包装精致价格适中，礼品榜热度高",
+          "image": "https://img.youzili.com/pic/106/B/367a.jpg?_uptime=20241210110517"
+        },
+        {
+          "name": "九阳全玻璃沸萃养生壶",
+          "platform": "京东",
+          "price": "约200-260元",
+          "brand": "九阳",
+          "shipping": "48小时内",
+          "reason": "小家电榜单高频，煮茶炖煮契合养生，品牌背书强、性价比款销量稳",
+          "image": "https://y.zdmimg.com/202607/17/6a59f49058c563606.jpg_a640.jpg"
+        },
+        {
+          "name": "香薰香皂花礼盒",
+          "platform": "京东",
+          "price": "约39-99元",
+          "brand": "包贝勒等",
+          "shipping": "48小时内",
+          "reason": "20000条评价好评97%，节日送女友闺蜜妈妈实用伴手礼，体面不贵",
+          "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2cc0/c4f371f50c1a059a7c760e1908de5f510d23768e64ca8739ab77f64453fa.png"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "淘宝",
+        "name": "五指毛桃茯苓祛湿茶包",
+        "link": "https://s.taobao.com/search?q=五指毛桃茯苓祛湿茶包",
+        "price": "约30-50元",
+        "brand": "农科院/养生茶品牌",
+        "shipping": "48小时内",
+        "hotReason": "淘宝海外榜已售100+、4000+评价，盛夏祛湿需求强，药食同源趋势带动",
+        "goodKeywords": [
+          "祛湿明显",
+          "独立包装方便",
+          "味道清香"
+        ],
+        "badKeywords": [
+          "效果因人而异"
+        ],
+        "match": true,
+        "matchReason": "契合祛湿温养季与女性养生，非黑名单品类，价格敏感友好",
+        "image": "https://cdn.yamibuy.net/item/809b69052757cfcfb0991a76cf92aeeb_0x0.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "当归黄芪红枣桂圆滋补汤料包",
+        "link": "https://s.taobao.com/search?q=当归黄芪红枣桂圆滋补汤料包",
+        "price": "约30-60元",
+        "brand": "药食同源滋补品牌",
+        "shipping": "48小时内",
+        "hotReason": "气血滋补药食同源汤料包，契合女性温养与送长辈，养生茶饮低糖趋势带动",
+        "goodKeywords": [
+          "料足",
+          "煲汤方便",
+          "气色好"
+        ],
+        "badKeywords": [
+          "药材味重"
+        ],
+        "match": true,
+        "matchReason": "药食同源温养方向，适合女性与长辈，避开自研膏饮",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/3937219703/O1CN01L3XXiwvpXJJ1chua_!!3937219703-0-C2M.jpg_360x360q90.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "红豆薏米芡实茶",
+        "link": "https://s.taobao.com/search?q=红豆薏米芡实茶",
+        "price": "约20-40元",
+        "brand": "养生茶品牌",
+        "shipping": "48小时内",
+        "hotReason": "经典祛湿组合，盛夏养生茶饮热销，独立茶包便于日常坚持",
+        "goodKeywords": [
+          "祛湿",
+          "独立小包",
+          "口感好"
+        ],
+        "badKeywords": [
+          "偏淡"
+        ],
+        "match": true,
+        "matchReason": "祛湿食补经典款，价格友好复购高，避开自研三参饮等",
+        "image": "https://img.cdn4dd.com/cdn-cgi/image/fit=contain,width=1200,height=672,format=auto/https://doordash-static.s3.amazonaws.com/media/photosV2/e30bd520-e3c5-4797-8521-cec8c0e711db-retina-large-variant-1.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "进口什锦巧克力礼盒",
+        "link": "https://s.taobao.com/search?q=进口什锦巧克力礼盒",
+        "price": "约60-120元",
+        "brand": "进口什锦巧克力",
+        "shipping": "48小时内",
+        "hotReason": "送妈妈/女性长辈七夕礼品榜热度高，进口夹心十种口味，包装体面",
+        "goodKeywords": [
+          "包装精美",
+          "口味多",
+          "送礼有面子"
+        ],
+        "badKeywords": [
+          "夏季易化"
+        ],
+        "match": true,
+        "matchReason": "节日送长辈体面礼，价格适中，非黑名单品牌",
+        "image": "https://img.youzili.com/pic/106/B/367a.jpg?_uptime=20241210110517"
+      },
+      {
+        "platform": "京东",
+        "name": "香薰香皂花礼盒",
+        "link": "https://search.jd.com/Search?keyword=香薰香皂花礼盒",
+        "price": "约39-99元",
+        "brand": "包贝勒等",
+        "shipping": "48小时内",
+        "hotReason": "京东20000条评价好评97%，七夕/生日送女友闺蜜妈妈实用伴手礼",
+        "goodKeywords": [
+          "好看",
+          "香味好",
+          "礼盒精致"
+        ],
+        "badKeywords": [
+          "香皂花偏小"
+        ],
+        "match": true,
+        "matchReason": "节日送礼体面平价，适合女性与长辈场景",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2cc0/c4f371f50c1a059a7c760e1908de5f510d23768e64ca8739ab77f64453fa.png"
+      },
+      {
+        "platform": "京东",
+        "name": "九阳全玻璃沸萃养生壶",
+        "link": "https://search.jd.com/Search?keyword=九阳全玻璃沸萃养生壶",
+        "price": "约200-260元",
+        "brand": "九阳",
+        "shipping": "48小时内",
+        "hotReason": "小家电榜单高频推荐，煮茶炖煮一机多用，品牌背书强、性价比款销量稳",
+        "goodKeywords": [
+          "玻璃好清洗",
+          "煮茶方便",
+          "颜值高"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量小家电，契合养生煮茶，非黑名单品牌",
+        "image": "https://y.zdmimg.com/202607/17/6a59f49058c563606.jpg_a640.jpg"
+      },
+      {
+        "platform": "京东",
+        "name": "台式即热饮水机",
+        "link": "https://search.jd.com/Search?keyword=台式即热饮水机",
+        "price": "约150-300元",
+        "brand": "国货小家电",
+        "shipping": "48小时内",
+        "hotReason": "随时喝温水，养生与家庭场景刚需，小家电幸福感榜单推荐",
+        "goodKeywords": [
+          "出水快",
+          "温度可调",
+          "小巧"
+        ],
+        "badKeywords": [
+          "水箱偏小"
+        ],
+        "match": true,
+        "matchReason": "家庭养生实用小家电，价格敏感友好",
+        "image": "https://cn.buydeem.com/cdn/shop/files/BUYDEEM_3.png?v=1717381397&width=3840"
+      },
+      {
+        "platform": "淘宝",
+        "name": "多功能料理锅",
+        "link": "https://s.taobao.com/search?q=多功能料理锅",
+        "price": "约150-300元",
+        "brand": "国货小家电",
+        "shipping": "48小时内",
+        "hotReason": "一锅多用适合县城家庭，小家电销量大幅增长，提升生活质量趋势",
+        "goodKeywords": [
+          "一锅多用",
+          "不粘",
+          "好清洗"
+        ],
+        "badKeywords": [
+          "功率偏大"
+        ],
+        "match": true,
+        "matchReason": "家庭实用小家电，性价比高，非黑名单",
+        "image": "https://md.huarenstore.com/media/1200/catalog/product/_/2/_2_158_1.jpg.webp"
+      },
+      {
+        "platform": "1688",
+        "name": "入门智能扫地机器人",
+        "link": "https://www.1688.com/?keywords=入门智能扫地机器人",
+        "price": "约300-600元",
+        "brand": "入门国货",
+        "shipping": "48小时内",
+        "hotReason": "解放双手清洁利器，小家电销量增长，县城家庭入门选择",
+        "goodKeywords": [
+          "扫得干净",
+          "操作简单",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "噪音偏大"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量家居好物，入门价位适合价格敏感人群",
+        "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i4/2210217913199/O1CN01vb0EsB1ZVC2pgNl1O_!!2210217913199.jpg_360x360q90.jpg_.webp"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
