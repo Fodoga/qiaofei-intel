@@ -1,5 +1,359 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-09",
+    "season": "深冬·祛湿温养进补季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "药食同源祛湿茶（赤小豆薏米茯苓芡实）",
+        "platform": "淘宝",
+        "price": "约19-49元",
+        "brand": "同仁堂/修正等",
+        "hotReason": "淘宝海外祛湿类目Top100热销，冬季进补祛湿需求叠加，独立茶包便携复购高",
+        "image": ""
+      },
+      {
+        "name": "苹果黄芪水/素颜茶袋泡",
+        "platform": "淘宝",
+        "price": "约29-59元",
+        "brand": "徽隆堂等",
+        "hotReason": "药食同源养生水趋势成分（红枣/黄芪/枸杞）走红，女性气血养颜场景驱动",
+        "image": ""
+      },
+      {
+        "name": "金银花菊花蒲公英下火茶",
+        "platform": "淘宝",
+        "price": "约19-39元",
+        "brand": "徽隆堂等",
+        "hotReason": "熬夜上火场景刚需，冬季火锅进补后降火需求上升，养生茶类目热销",
+        "image": ""
+      },
+      {
+        "name": "女性私护益生菌（蔓越莓/乳酸菌）",
+        "platform": "淘宝",
+        "price": "约59-129元",
+        "brand": "多品牌",
+        "hotReason": "她经济+女性预防保健意识提升，2026女性健康类目持续升温，高复购",
+        "image": ""
+      },
+      {
+        "name": "便携伸缩冲牙器",
+        "platform": "淘宝",
+        "price": "约99-199元",
+        "brand": "usmile等",
+        "hotReason": "开学/居家口腔护理好物榜单常客，便携实用，送礼自用两宜",
+        "image": ""
+      },
+      {
+        "name": "护眼台灯（国AA级）",
+        "platform": "京东",
+        "price": "约99-199元",
+        "brand": "书客等",
+        "hotReason": "开学季+居家学习办公刚需，护眼健康属性强，家长为孩子购置",
+        "image": ""
+      },
+      {
+        "name": "自带线快充充电宝",
+        "platform": "淘宝",
+        "price": "约59-129元",
+        "brand": "绿联等",
+        "hotReason": "开学/通勤数码配件热销，自带线便携，性价比高",
+        "image": ""
+      },
+      {
+        "name": "灭蚊灯/驱蚊小家电",
+        "platform": "淘宝",
+        "price": "约69-159元",
+        "brand": "希亦等",
+        "hotReason": "宿舍/家庭物理驱蚊需求，无喷洒更安心，小家电榜单推荐",
+        "image": ""
+      },
+      {
+        "name": "开放式蓝牙耳夹耳机",
+        "platform": "京东",
+        "price": "约199-399元",
+        "brand": "韶音等",
+        "hotReason": "开学数码好物，开放式佩戴舒适，运动通勤场景热销",
+        "image": ""
+      },
+      {
+        "name": "小型静音加湿器",
+        "platform": "京东",
+        "price": "约49-99元",
+        "brand": "多品牌",
+        "hotReason": "冬季干燥+暖气房刚需，卧室办公桌面加湿，提升生活质量小家电",
+        "image": ""
+      },
+      {
+        "name": "颈椎/腰椎热敷按摩靠垫",
+        "platform": "京东",
+        "price": "约99-199元",
+        "brand": "多品牌",
+        "hotReason": "送长辈父母体面礼品，冬季温养热敷场景，健康养生属性强",
+        "image": ""
+      },
+      {
+        "name": "艾草泡脚丸/泡脚包",
+        "platform": "拼多多",
+        "price": "约9.9-29元",
+        "brand": "多品牌",
+        "hotReason": "冬季祛湿温养刚需，泡脚养生高频复购，价格敏感友好",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "深冬温养·祛湿进补+暖心好礼周",
+      "reason": "12月深冬，三四线县城女性注重祛湿温养与家人健康，叠加年末送礼（送长辈父母）与居家保暖小家电需求，选品围绕药食同源进补、私护益生菌、暖身小家电与体面礼品，价格敏感友好、高复购",
+      "zones": [
+        {
+          "zone": "祛湿温养·药食同源进补",
+          "products": [
+            "陈皮茯苓山药粉独立小袋",
+            "苹果黄芪素颜茶袋泡",
+            "金银花菊花下火茶",
+            "艾草泡脚丸"
+          ]
+        },
+        {
+          "zone": "女性健康·私护养护",
+          "products": [
+            "女性私护益生菌（蔓越莓/乳酸菌）",
+            "温和型私护护理凝胶",
+            "私密灸（非爱善天使自有）"
+          ]
+        },
+        {
+          "zone": "暖心好礼·居家小家电",
+          "products": [
+            "护眼台灯（国AA级）",
+            "便携伸缩冲牙器",
+            "小型静音加湿器",
+            "颈椎热敷按摩靠垫"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "苹果黄芪素颜茶袋泡",
+          "platform": "淘宝",
+          "price": "约29-59元",
+          "brand": "徽隆堂等",
+          "shipping": "48小时内",
+          "reason": "药食同源养生水趋势成分，女性气血养颜场景，独立袋泡便携复购高",
+          "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i4/2216259160235/O1CN017qNdxyWQGzC2vH2e_!!4611686018427381931-0-item_pic.jpg_360x360q90.jpg_.webp"
+        },
+        {
+          "name": "护眼台灯（国AA级）",
+          "platform": "京东",
+          "price": "约99-199元",
+          "brand": "书客等",
+          "shipping": "48小时内",
+          "reason": "开学居家学习刚需，护眼健康属性强，家长为孩子购置，性价比高",
+          "image": "https://img.alicdn.com/imgextra/i2/24381769/O1CN01R8NWLk1OwFmU21cYN_!!24381769.jpg_q50.jpg_.webp"
+        },
+        {
+          "name": "便携伸缩冲牙器",
+          "platform": "淘宝",
+          "price": "约99-199元",
+          "brand": "usmile等",
+          "shipping": "48小时内",
+          "reason": "口腔护理好物榜单常客，便携实用，送礼自用两宜",
+          "image": "https://y.zdmimg.com/202604/20/69e5dcd9e252c1071.png_a640.jpg"
+        },
+        {
+          "name": "颈椎热敷按摩靠垫",
+          "platform": "京东",
+          "price": "约99-199元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "送长辈父母体面礼品，冬季温养热敷场景，健康养生属性强",
+          "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/3937219703/O1CN01ZSG6Cc2LY2Am1Bmc8_!!3937219703-0-C2M.jpg_360x360q90.jpg_.webp"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "淘宝",
+        "name": "苹果黄芪素颜茶袋泡",
+        "link": "https://s.taobao.com/search?q=苹果黄芪素颜茶袋泡",
+        "price": "约29-59元",
+        "brand": "徽隆堂等",
+        "shipping": "48小时内",
+        "hotReason": "药食同源养生水趋势成分（红枣/黄芪/枸杞）走红，女性气血养颜场景驱动，独立袋泡复购高",
+        "goodKeywords": [
+          "便携",
+          "口感好",
+          "气色改善"
+        ],
+        "badKeywords": [
+          "味道偏淡"
+        ],
+        "match": true,
+        "matchReason": "药食同源女性养颜，价格敏感友好高复购",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%8B%B9%E6%9E%9C%E9%BB%84%E8%8A%AA%E7%B4%A0%E9%A2%9C%E8%8C%B6%E8%A2%8B%E6%B3%A1%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "金银花菊花蒲公英下火茶",
+        "link": "https://s.taobao.com/search?q=金银花菊花蒲公英下火茶",
+        "price": "约19-39元",
+        "brand": "徽隆堂等",
+        "shipping": "48小时内",
+        "hotReason": "熬夜上火场景刚需，冬季火锅进补后降火需求上升，养生茶类目热销",
+        "goodKeywords": [
+          "下火",
+          "独立包装",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "偏苦"
+        ],
+        "match": true,
+        "matchReason": "养生食补降火，价格敏感友好",
+        "image": "https://img.alicdn.com/imgextra/i1/3937219703/O1CN01hM952W2LY20aMbJLr_!!2-item_pic.png_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "温和型私护护理凝胶",
+        "link": "https://s.taobao.com/search?q=温和型私护护理凝胶",
+        "price": "约39-89元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "女性私护养护刚需，温和型更受县城女性青睐，复购稳定",
+        "goodKeywords": [
+          "温和",
+          "不刺激",
+          "清爽"
+        ],
+        "badKeywords": [
+          "包装一般"
+        ],
+        "match": true,
+        "matchReason": "护理凝胶非棉品方向，避开自研品类",
+        "image": "https://img.alicdn.com/imgextra/i4/2201279696471/O1CN01oPcJUj1xflyMVXd7q_!!2201279696471.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "私密灸（非爱善天使自有）",
+        "link": "https://s.taobao.com/search?q=私密灸",
+        "price": "约49-99元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "冬季温养艾灸需求上升，私密灸非棉品方向，女性养生场景",
+        "goodKeywords": [
+          "温热舒适",
+          "方便"
+        ],
+        "badKeywords": [
+          "烟味"
+        ],
+        "match": true,
+        "matchReason": "私密灸非爱善天使自有方向，温养场景匹配",
+        "image": "https://bkimg.cdn.bcebos.com/pic/8644ebf81a4c510fd9f9206c5d00322dd42a28340f09?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,w_600"
+      },
+      {
+        "platform": "京东",
+        "name": "护眼台灯（国AA级）",
+        "link": "https://search.jd.com/Search?keyword=护眼台灯国AA级",
+        "price": "约99-199元",
+        "brand": "书客等",
+        "shipping": "48小时内",
+        "hotReason": "开学居家学习刚需，护眼健康属性强，家长为孩子购置，榜单常客",
+        "goodKeywords": [
+          "护眼",
+          "亮度可调",
+          "做工好"
+        ],
+        "badKeywords": [
+          "偏重"
+        ],
+        "match": true,
+        "matchReason": "开学季家居好物，健康护眼，性价比高",
+        "image": "https://img.alicdn.com/imgextra/i2/24381769/O1CN01R8NWLk1OwFmU21cYN_!!24381769.jpg_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "便携伸缩冲牙器",
+        "link": "https://s.taobao.com/search?q=便携伸缩冲牙器",
+        "price": "约99-199元",
+        "brand": "usmile等",
+        "shipping": "48小时内",
+        "hotReason": "口腔护理好物榜单常客，便携实用，送礼自用两宜",
+        "goodKeywords": [
+          "便携",
+          "清洁力强",
+          "伸缩设计"
+        ],
+        "badKeywords": [
+          "水箱偏小"
+        ],
+        "match": true,
+        "matchReason": "个护小家电，提升生活质量，送礼自用",
+        "image": "https://y.zdmimg.com/202604/20/69e5dcd9e252c1071.png_a640.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "自带线快充充电宝",
+        "link": "https://s.taobao.com/search?q=自带线快充充电宝",
+        "price": "约59-129元",
+        "brand": "绿联等",
+        "shipping": "48小时内",
+        "hotReason": "开学/通勤数码配件热销，自带线便携，性价比高",
+        "goodKeywords": [
+          "自带线",
+          "快充",
+          "便携"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "开学季实用数码好物，价格敏感友好",
+        "image": "https://images.lulian.cn/upload/202605/1778831837.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "灭蚊灯/驱蚊小家电",
+        "link": "https://s.taobao.com/search?q=灭蚊灯驱蚊小家电",
+        "price": "约69-159元",
+        "brand": "希亦等",
+        "shipping": "48小时内",
+        "hotReason": "宿舍/家庭物理驱蚊需求，无喷洒更安心，小家电榜单推荐",
+        "goodKeywords": [
+          "静音",
+          "物理驱蚊",
+          "安全"
+        ],
+        "badKeywords": [
+          "效果一般"
+        ],
+        "match": true,
+        "matchReason": "实用小家电，家庭宿舍场景，健康安心",
+        "image": "https://am.zdmimg.com/202608/16/6a816e855da074625.jpg_e1080.jpg"
+      },
+      {
+        "platform": "京东",
+        "name": "颈椎热敷按摩靠垫",
+        "link": "https://search.jd.com/Search?keyword=颈椎热敷按摩靠垫",
+        "price": "约99-199元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "送长辈父母体面礼品，冬季温养热敷场景，健康养生属性强",
+        "goodKeywords": [
+          "热敷舒适",
+          "送礼体面",
+          "做工好"
+        ],
+        "badKeywords": [
+          "力度偏轻"
+        ],
+        "match": true,
+        "matchReason": "送长辈健康礼品，冬季温养场景匹配",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/3937219703/O1CN01ZSG6Cc2LY2Am1Bmc8_!!3937219703-0-C2M.jpg_360x360q90.jpg_.webp"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
