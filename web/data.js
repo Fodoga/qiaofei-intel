@@ -1,5 +1,173 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-10",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "药食同源草本茶（红豆薏米枸杞红枣组合）",
+        "platform": "淘宝",
+        "price": "约19-49元",
+        "brand": "多品牌",
+        "hotReason": "中式养生水市场热门成分含红豆、薏米、枸杞、红枣，祛湿品类上承健脾下启美容减肥，夏季搜索与销量双高",
+        "image": ""
+      },
+      {
+        "name": "女性私护益生菌（蔓越莓/乳酸菌）",
+        "platform": "淘宝",
+        "price": "约39-99元",
+        "brand": "多品牌",
+        "hotReason": "2026中国私护市场预计突破450亿元，需求从基础清洁转向科学养护，益生菌类复购高",
+        "image": ""
+      },
+      {
+        "name": "温和型私护护理凝胶",
+        "platform": "淘宝",
+        "price": "约29-79元",
+        "brand": "多品牌",
+        "hotReason": "私护科学养护趋势，成分安全、PH平衡成选购关键词，非棉品方向契合平台定位",
+        "image": ""
+      },
+      {
+        "name": "全玻璃养生壶/沸萃养生壶",
+        "platform": "京东",
+        "price": "约199-299元",
+        "brand": "九阳等",
+        "hotReason": "小家电升级需求激增，养生壶煮茶炖煮一机多用，夏季煮祛湿茶高频使用",
+        "image": ""
+      },
+      {
+        "name": "台式即热饮水机",
+        "platform": "京东",
+        "price": "约199-499元",
+        "brand": "多品牌",
+        "hotReason": "提升生活品质小家电榜单常客，随时喝温水契合养生人群，厨房小家电需求激增",
+        "image": ""
+      },
+      {
+        "name": "多功能料理锅",
+        "platform": "淘宝",
+        "price": "约129-299元",
+        "brand": "多品牌",
+        "hotReason": "一锅多用烹饪轻松，高性价比小家电推荐榜单高频出现，家庭场景实用",
+        "image": ""
+      },
+      {
+        "name": "入门智能扫地机器人",
+        "platform": "1688",
+        "price": "约299-699元",
+        "brand": "多品牌",
+        "hotReason": "智能化便捷化小家电销量大幅增长，解放双手清洁利器，源头厂货性价比高",
+        "image": ""
+      },
+      {
+        "name": "颈椎热敷按摩靠垫",
+        "platform": "京东",
+        "price": "约99-199元",
+        "brand": "多品牌",
+        "hotReason": "送长辈与自用两相宜，热敷按摩缓解疲劳，节日礼品场景热销",
+        "image": ""
+      },
+      {
+        "name": "药食同源破壁粉剂（七白粉/山药茯苓粉）",
+        "platform": "淘宝",
+        "price": "约29-69元",
+        "brand": "多品牌",
+        "hotReason": "破壁粉剂吸收率提升、即冲即饮便携，女性药食同源滋补粉品牌盘点热度高",
+        "image": ""
+      },
+      {
+        "name": "艾草泡脚丸/泡脚包",
+        "platform": "拼多多",
+        "price": "约9.9-29元",
+        "brand": "多品牌",
+        "hotReason": "祛湿温养季刚需，价格敏感友好、高复购，家庭共享场景",
+        "image": ""
+      },
+      {
+        "name": "香薰蜡烛伴手礼盒",
+        "platform": "1688",
+        "price": "约19-59元",
+        "brand": "多品牌",
+        "hotReason": "节日送礼体面合宜，伴手礼包装需求旺，源头厂货性价比高",
+        "image": ""
+      },
+      {
+        "name": "保温杯女士礼盒装",
+        "platform": "京东",
+        "price": "约59-129元",
+        "brand": "多品牌",
+        "hotReason": "送长辈/送女性体面实用，节日礼品榜单常客，好评率高",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿温养·家人关怀周",
+      "reason": "盛夏湿热交蒸，祛湿健脾为养生主线；同时兼顾送长辈父母与家庭生活品质提升，选品以药食同源食补、私护科学养护、实用小家电与体面礼品为主，价格敏感友好、高复购",
+      "zones": [
+        {
+          "zone": "祛湿健脾食养专区",
+          "products": [
+            "红豆薏米芡实茶",
+            "陈皮茯苓山药粉独立小袋",
+            "艾草泡脚丸/泡脚包",
+            "五指毛桃茯苓祛湿茶包"
+          ]
+        },
+        {
+          "zone": "女性科学养护专区",
+          "products": [
+            "女性私护益生菌（蔓越莓/乳酸菌）",
+            "温和型私护护理凝胶",
+            "私密灸（非爱善天使自有）"
+          ]
+        },
+        {
+          "zone": "家人关怀·实用好物专区",
+          "products": [
+            "颈椎热敷按摩靠垫",
+            "全玻璃养生壶",
+            "保温杯女士礼盒装",
+            "香薰蜡烛伴手礼盒"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "全玻璃养生壶/沸萃养生壶",
+          "platform": "京东",
+          "price": "约199-299元",
+          "brand": "九阳等",
+          "shipping": "48小时内",
+          "reason": "煮祛湿茶高频使用，一机多用提升生活品质，品牌背书好评率高",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%85%A8%E7%8E%BB%E7%92%83%E5%85%BB%E7%94%9F%E5%A3%B6/%E6%B2%B8%E8%90%83%E5%85%BB%E7%94%9F%E5%A3%B6%3C/text%3E%3C/svg%3E"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "京东",
+        "name": "全玻璃养生壶/沸萃养生壶",
+        "link": "https://search.jd.com/Search?keyword=全玻璃养生壶",
+        "price": "约199-299元",
+        "brand": "九阳等",
+        "shipping": "48小时内",
+        "hotReason": "厨房小家电升级需求激增，养生壶煮茶炖煮一机多用，夏季煮祛湿茶高频",
+        "goodKeywords": [
+          "玻璃壶身",
+          "萃取好",
+          "易清洗"
+        ],
+        "badKeywords": [
+          "占地方"
+        ],
+        "match": true,
+        "matchReason": "实用小家电提升生活品质，品牌背书好评率高",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%85%A8%E7%8E%BB%E7%92%83%E5%85%BB%E7%94%9F%E5%A3%B6/%E6%B2%B8%E8%90%83%E5%85%BB%E7%94%9F%E5%A3%B6%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "season": "深冬·祛湿温养进补季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
