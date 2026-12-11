@@ -1,5 +1,361 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-11",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "现炖燕窝/红枣银耳莲子羹即食滋补饮品",
+        "platform": "淘宝",
+        "price": "约39-99元/组",
+        "brand": "淳燕等",
+        "hotReason": "现制养生饮品年增约126%，女性滋补场景高频，夏季温养需求旺",
+        "image": ""
+      },
+      {
+        "name": "女性私护益生菌（蔓越莓/乳酸菌）",
+        "platform": "细莫严选",
+        "price": "约149元/3盒",
+        "brand": "细莫自营",
+        "hotReason": "社群团购平台自营私护益生菌热销，女性私密健康复购高",
+        "image": ""
+      },
+      {
+        "name": "南极磷虾油凝胶糖果",
+        "platform": "细莫严选",
+        "price": "约104元/瓶",
+        "brand": "细莫自营",
+        "hotReason": "春季特惠滋补品，中老年与女性心脑养护需求",
+        "image": ""
+      },
+      {
+        "name": "苏泊尔平价大容量电饭煲F50X96",
+        "platform": "京东",
+        "price": "约279元活动价",
+        "brand": "苏泊尔",
+        "hotReason": "双12热门实用小家电盘点，家用刚需性价比高",
+        "image": ""
+      },
+      {
+        "name": "飞利浦入门电动牙刷",
+        "platform": "京东",
+        "price": "约百元档",
+        "brand": "飞利浦",
+        "hotReason": "口腔护理品控稳定，长辈易上手，送礼实用走心",
+        "image": ""
+      },
+      {
+        "name": "希亦K-lamp灭蚊器",
+        "platform": "淘宝",
+        "price": "约百元内",
+        "brand": "希亦",
+        "hotReason": "夏季驱蚊小家电刚需，高性价比小家电清单推荐",
+        "image": ""
+      },
+      {
+        "name": "永生花香皂花礼盒/香薰蜡烛礼盒",
+        "platform": "京东",
+        "price": "约39-129元",
+        "brand": "RoseBox/BAHAINIAO等",
+        "hotReason": "七夕/圣诞送礼热门，京东评论数万+，体面不贵",
+        "image": ""
+      },
+      {
+        "name": "金丝檀木梳子镜礼盒",
+        "platform": "京东",
+        "price": "约59-129元",
+        "brand": "京东鲜花自营等",
+        "hotReason": "送长辈/伴手礼热门，评论1万+，实用体面",
+        "image": ""
+      },
+      {
+        "name": "平价空气炸锅",
+        "platform": "淘宝",
+        "price": "约百元档",
+        "brand": "美的等",
+        "hotReason": "平价高性价比小家电，提升居家生活质量",
+        "image": ""
+      },
+      {
+        "name": "电炖锅/养生炖盅",
+        "platform": "淘宝",
+        "price": "约79-159元",
+        "brand": "美的/苏泊尔等",
+        "hotReason": "夏季炖煮滋补汤品场景，实用小家电推荐榜常客",
+        "image": ""
+      },
+      {
+        "name": "除湿机/小型除湿器",
+        "platform": "京东",
+        "price": "约百元档起",
+        "brand": "美的等",
+        "hotReason": "盛夏祛湿季刚需，提升居家舒适度",
+        "image": ""
+      },
+      {
+        "name": "保温壶/大容量保温杯",
+        "platform": "淘宝",
+        "price": "约39-99元",
+        "brand": "富光等",
+        "hotReason": "实用小家电/家居好物清单高频，送长辈实用",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿温养·家人体面礼",
+      "reason": "12月盛夏湿热，女性祛湿温养与私护益生菌需求上升；同时临近节日送礼场景，平价实用小家电与体面礼盒兼顾性价比与心意，契合三四线县城女性为家人购置的决策习惯。",
+      "zones": [
+        {
+          "zone": "祛湿温养食补",
+          "products": [
+            "陈皮茯苓茶",
+            "红豆薏米芡实茶",
+            "即食银耳莲子羹",
+            "山药葛根粉"
+          ]
+        },
+        {
+          "zone": "女性私护养护（非棉品）",
+          "products": [
+            "女性私护益生菌",
+            "温和护理凝胶",
+            "私密灸"
+          ]
+        },
+        {
+          "zone": "居家实用小家电与体面礼",
+          "products": [
+            "平价电饭煲",
+            "电炖锅",
+            "除湿机",
+            "永生花香皂花礼盒",
+            "檀木梳镜礼盒"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "陈皮茯苓祛湿茶（独立茶包）",
+          "platform": "淘宝",
+          "price": "约29-59元",
+          "brand": "修正/同仁堂等",
+          "shipping": "48小时内",
+          "reason": "盛夏祛湿刚需，独立茶包方便，价格敏感友好，复购高",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E9%99%88%E7%9A%AE%E8%8C%AF%E8%8B%93%E7%A5%9B%E6%B9%BF%E8%8C%B6%EF%BC%88%E7%8B%AC%E7%AB%8B%E8%8C%B6%E5%8C%85%EF%BC%89%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "苏泊尔平价大容量电饭煲",
+          "platform": "京东",
+          "price": "约279元",
+          "brand": "苏泊尔",
+          "shipping": "24-48小时",
+          "reason": "双12热门实用小家电，家用刚需，性价比高",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%8B%8F%E6%B3%8A%E5%B0%94%E5%B9%B3%E4%BB%B7%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%94%B5%E9%A5%AD%E7%85%B2%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "永生花香皂花礼盒",
+          "platform": "京东",
+          "price": "约39-99元",
+          "brand": "RoseBox等",
+          "shipping": "48小时内",
+          "reason": "节日送礼体面不贵，京东评论数万+，适合七夕/送长辈",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E6%B0%B8%E7%94%9F%E8%8A%B1%E9%A6%99%E7%9A%82%E8%8A%B1%E7%A4%BC%E7%9B%92%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "金丝檀木梳子镜礼盒",
+          "platform": "京东",
+          "price": "约59-129元",
+          "brand": "京东鲜花自营等",
+          "shipping": "48小时内",
+          "reason": "送长辈/伴手礼实用体面，评论1万+，价格合宜",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E9%87%91%E4%B8%9D%E6%AA%80%E6%9C%A8%E6%A2%B3%E5%AD%90%E9%95%9C%E7%A4%BC%E7%9B%92%3C/text%3E%3C/svg%3E"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "淘宝",
+        "name": "陈皮茯苓祛湿茶（独立茶包）",
+        "link": "https://s.taobao.com/search?q=陈皮茯苓祛湿茶",
+        "price": "约29-59元",
+        "brand": "修正/同仁堂等",
+        "shipping": "48小时内",
+        "hotReason": "盛夏祛湿季搜索上升，独立茶包方便冲泡，药食同源复购高",
+        "goodKeywords": [
+          "祛湿",
+          "方便",
+          "口感好"
+        ],
+        "badKeywords": [
+          "味道淡"
+        ],
+        "match": true,
+        "matchReason": "契合祛湿温养与价格敏感人群，非自研品类",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E9%99%88%E7%9A%AE%E8%8C%AF%E8%8B%93%E7%A5%9B%E6%B9%BF%E8%8C%B6%EF%BC%88%E7%8B%AC%E7%AB%8B%E8%8C%B6%E5%8C%85%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "即食银耳莲子羹（免煮）",
+        "link": "https://s.taobao.com/search?q=即食银耳莲子羹",
+        "price": "约29-69元/组",
+        "brand": "淳燕等",
+        "shipping": "48小时内",
+        "hotReason": "现制养生饮品年增约126%，女性滋补场景高频，免煮便捷",
+        "goodKeywords": [
+          "方便",
+          "滋润",
+          "好吃"
+        ],
+        "badKeywords": [
+          "偏甜"
+        ],
+        "match": true,
+        "matchReason": "养生食补方向，适合女性日常温养，性价比友好",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%8D%B3%E9%A3%9F%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%BE%B9%EF%BC%88%E5%85%8D%E7%85%AE%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "苏泊尔平价大容量电饭煲",
+        "link": "https://search.jd.com/Search?keyword=苏泊尔电饭煲",
+        "price": "约279元",
+        "brand": "苏泊尔",
+        "shipping": "24-48小时",
+        "hotReason": "双12热门实用小家电盘点，家用刚需，品牌口碑稳定",
+        "goodKeywords": [
+          "耐用",
+          "煮饭香",
+          "容量大"
+        ],
+        "badKeywords": [
+          "内胆一般"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的家用刚需小家电，价格敏感友好",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%8B%8F%E6%B3%8A%E5%B0%94%E5%B9%B3%E4%BB%B7%E5%A4%A7%E5%AE%B9%E9%87%8F%E7%94%B5%E9%A5%AD%E7%85%B2%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "电炖锅/养生炖盅",
+        "link": "https://s.taobao.com/search?q=电炖锅养生炖盅",
+        "price": "约79-159元",
+        "brand": "美的/苏泊尔等",
+        "shipping": "48小时内",
+        "hotReason": "夏季炖煮滋补汤品场景，实用小家电推荐榜常客",
+        "goodKeywords": [
+          "炖汤方便",
+          "静音",
+          "好清洗"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "养生食补配套小家电，适合家庭日常使用",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%94%B5%E7%82%96%E9%94%85/%E5%85%BB%E7%94%9F%E7%82%96%E7%9B%85%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "小型除湿机",
+        "link": "https://search.jd.com/Search?keyword=小型除湿机",
+        "price": "约百元档起",
+        "brand": "美的等",
+        "shipping": "48小时内",
+        "hotReason": "盛夏祛湿季刚需，提升居家舒适度，搜索上升",
+        "goodKeywords": [
+          "除湿快",
+          "静音",
+          "省电"
+        ],
+        "badKeywords": [
+          "水箱小"
+        ],
+        "match": true,
+        "matchReason": "祛湿季家居好物，实用且价格友好",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%B0%8F%E5%9E%8B%E9%99%A4%E6%B9%BF%E6%9C%BA%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "永生花香皂花礼盒",
+        "link": "https://search.jd.com/Search?keyword=永生花香皂花礼盒",
+        "price": "约39-99元",
+        "brand": "RoseBox等",
+        "shipping": "48小时内",
+        "hotReason": "节日送礼热门，京东评论数万+，体面不贵",
+        "goodKeywords": [
+          "好看",
+          "包装精致",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "香味浓"
+        ],
+        "match": true,
+        "matchReason": "节日/送长辈体面礼品，价格敏感友好",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E6%B0%B8%E7%94%9F%E8%8A%B1%E9%A6%99%E7%9A%82%E8%8A%B1%E7%A4%BC%E7%9B%92%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "金丝檀木梳子镜礼盒",
+        "link": "https://search.jd.com/Search?keyword=檀木梳子镜礼盒",
+        "price": "约59-129元",
+        "brand": "京东鲜花自营等",
+        "shipping": "48小时内",
+        "hotReason": "送长辈/伴手礼热门，评论1万+，实用体面",
+        "goodKeywords": [
+          "质感好",
+          "送礼体面",
+          "实用"
+        ],
+        "badKeywords": [
+          "包装一般"
+        ],
+        "match": true,
+        "matchReason": "送长辈父母体面礼品，契合家人场景",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E9%87%91%E4%B8%9D%E6%AA%80%E6%9C%A8%E6%A2%B3%E5%AD%90%E9%95%9C%E7%A4%BC%E7%9B%92%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "平价空气炸锅",
+        "link": "https://s.taobao.com/search?q=平价空气炸锅",
+        "price": "约百元档",
+        "brand": "美的等",
+        "shipping": "48小时内",
+        "hotReason": "平价高性价比小家电，提升居家生活质量，推荐榜常客",
+        "goodKeywords": [
+          "好用",
+          "省油",
+          "易清洗"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "实用小家电，价格敏感友好，家庭场景强",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%B9%B3%E4%BB%B7%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "大容量保温壶",
+        "link": "https://s.taobao.com/search?q=大容量保温壶",
+        "price": "约39-99元",
+        "brand": "富光等",
+        "shipping": "48小时内",
+        "hotReason": "实用家居好物清单高频，送长辈实用，保温需求稳定",
+        "goodKeywords": [
+          "保温好",
+          "容量大",
+          "耐用"
+        ],
+        "badKeywords": [
+          "偏重"
+        ],
+        "match": true,
+        "matchReason": "家居实用好物，适合送长辈父母，性价比高",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%A4%A7%E5%AE%B9%E9%87%8F%E4%BF%9D%E6%B8%A9%E5%A3%B6%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
