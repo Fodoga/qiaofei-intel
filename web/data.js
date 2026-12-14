@@ -1,5 +1,369 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-14",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "南京同仁堂赤小豆薏米茯苓祛湿茶",
+        "platform": "京东",
+        "price": "约29-59元/盒",
+        "brand": "南京同仁堂",
+        "hotReason": "京东祛湿茶热销榜常客，评论数20万+，药食同源祛湿需求夏季旺盛",
+        "image": ""
+      },
+      {
+        "name": "同仁堂茯苓白术祛湿胶囊",
+        "platform": "淘宝",
+        "price": "约69-129元/瓶",
+        "brand": "同仁堂",
+        "hotReason": "药食同源选购指南推荐，主打茯苓白术经典成分，夏季祛湿调理需求高",
+        "image": ""
+      },
+      {
+        "name": "女性私护益生菌（蔓越莓/乳酸菌）",
+        "platform": "细莫严选",
+        "price": "约149元/3盒",
+        "brand": "细莫自营",
+        "hotReason": "社群团购平台女性健康类目热销，私护益生菌复购率高",
+        "image": ""
+      },
+      {
+        "name": "智能颈椎按摩仪",
+        "platform": "淘宝",
+        "price": "约99-199元",
+        "brand": "多品牌",
+        "hotReason": "七夕/送礼好物推荐清单高频出现，实用陪伴型礼品需求上升",
+        "image": ""
+      },
+      {
+        "name": "便携折叠咖啡机",
+        "platform": "淘宝",
+        "price": "约129-259元",
+        "brand": "多品牌",
+        "hotReason": "七夕高质量好物推荐，实用小家电送礼场景增长",
+        "image": ""
+      },
+      {
+        "name": "身体香氛精华喷雾",
+        "platform": "淘宝",
+        "price": "约59-129元",
+        "brand": "薇格芮等",
+        "hotReason": "七夕礼物推荐清单热门，天然护肤个护方向，女性自用送礼两宜",
+        "image": ""
+      },
+      {
+        "name": "沐浴香氛礼盒",
+        "platform": "京东",
+        "price": "约79-159元",
+        "brand": "浔至等",
+        "hotReason": "七夕送礼好物推荐，体面礼盒装，适合女性及送长辈场景",
+        "image": ""
+      },
+      {
+        "name": "金丝檀木梳子镜礼盒",
+        "platform": "京东",
+        "price": "约59-129元",
+        "brand": "多品牌",
+        "hotReason": "京东礼品盒热销，评论10000+，实用伴手礼，送女士/长辈体面",
+        "image": ""
+      },
+      {
+        "name": "乐高永生花系列",
+        "platform": "淘宝",
+        "price": "约199-399元",
+        "brand": "乐高",
+        "hotReason": "七夕礼物推荐创意款，永生花替代鲜花，保存时间长，送礼有心意",
+        "image": ""
+      },
+      {
+        "name": "南极磷虾油凝胶糖果",
+        "platform": "细莫严选",
+        "price": "约104元/瓶",
+        "brand": "细莫自营",
+        "hotReason": "社群团购健康食品热销，中老年养生送礼方向，复购稳定",
+        "image": ""
+      },
+      {
+        "name": "药食同源养生茶（二十四节气茶方）",
+        "platform": "淘宝",
+        "price": "约39-69元",
+        "brand": "多品牌",
+        "hotReason": "淘宝药食同源养生茶Top500热销，顺时养生概念夏季祛湿需求旺",
+        "image": ""
+      },
+      {
+        "name": "智能扫地机器人（入门款）",
+        "platform": "1688",
+        "price": "约399-699元",
+        "brand": "多品牌",
+        "hotReason": "提升生活质量家居好物，入门款性价比高，县城家庭升级需求",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿温养·实用好礼周",
+      "reason": "盛夏湿气重，祛湿茶饮、药食同源食补需求旺盛；同时七夕送礼场景延续，实用小家电与体面礼盒兼顾自用与送礼，符合县城女性价格敏感、重性价比的决策习惯",
+      "zones": [
+        {
+          "zone": "祛湿温养食补专区",
+          "products": [
+            "南京同仁堂赤小豆薏米茯苓祛湿茶",
+            "同仁堂茯苓白术祛湿胶囊",
+            "药食同源二十四节气养生茶",
+            "南极磷虾油凝胶糖果"
+          ]
+        },
+        {
+          "zone": "实用小家电提升生活专区",
+          "products": [
+            "智能颈椎按摩仪",
+            "便携折叠咖啡机",
+            "智能扫地机器人（入门款）"
+          ]
+        },
+        {
+          "zone": "体面送礼个护专区",
+          "products": [
+            "身体香氛精华喷雾",
+            "沐浴香氛礼盒",
+            "金丝檀木梳子镜礼盒",
+            "乐高永生花系列"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "南京同仁堂赤小豆薏米茯苓祛湿茶",
+          "platform": "京东",
+          "price": "约29-59元/盒",
+          "brand": "南京同仁堂",
+          "shipping": "48小时内",
+          "reason": "京东祛湿茶热销榜常客，评论20万+，药食同源祛湿需求夏季旺盛，价格亲民复购高",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%8D%97%E4%BA%AC%E5%90%8C%E4%BB%81%E5%A0%82%E8%B5%A4%E5%B0%8F%E8%B1%86%E8%96%8F%E7%B1%B3%E8%8C%AF%E8%8B%93%E7%A5%9B%E6%B9%BF%E8%8C%B6%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "智能颈椎按摩仪",
+          "platform": "淘宝",
+          "price": "约99-199元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "七夕/送礼好物推荐高频，实用陪伴型礼品，适合送长辈与自用，性价比高",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E6%99%BA%E8%83%BD%E9%A2%88%E6%A4%8E%E6%8C%89%E6%91%A9%E4%BB%AA%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "身体香氛精华喷雾",
+          "platform": "淘宝",
+          "price": "约59-129元",
+          "brand": "薇格芮等",
+          "shipping": "48小时内",
+          "reason": "七夕礼物推荐清单热门，天然护肤个护方向，女性自用送礼两宜，价格敏感友好",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%BA%AB%E4%BD%93%E9%A6%99%E6%B0%9B%E7%B2%BE%E5%8D%8E%E5%96%B7%E9%9B%BE%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "南极磷虾油凝胶糖果",
+          "platform": "细莫严选",
+          "price": "约104元/瓶",
+          "brand": "细莫自营",
+          "shipping": "48小时内",
+          "reason": "社群团购健康食品热销，中老年养生送礼方向，复购稳定，体面合宜",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%8D%97%E6%9E%81%E7%A3%B7%E8%99%BE%E6%B2%B9%E5%87%9D%E8%83%B6%E7%B3%96%E6%9E%9C%3C/text%3E%3C/svg%3E"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "京东",
+        "name": "南京同仁堂赤小豆薏米茯苓祛湿茶",
+        "link": "https://s.taobao.com/search?q=南京同仁堂赤小豆薏米茯苓祛湿茶",
+        "price": "约29-59元/盒",
+        "brand": "南京同仁堂",
+        "shipping": "48小时内",
+        "hotReason": "京东祛湿茶热销榜常客，评论数20万+，药食同源祛湿需求夏季旺盛",
+        "goodKeywords": [
+          "祛湿效果好",
+          "独立包装方便",
+          "味道清淡",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "效果因人而异"
+        ],
+        "match": true,
+        "matchReason": "药食同源祛湿茶，价格亲民复购高，契合县城女性养生需求",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%8D%97%E4%BA%AC%E5%90%8C%E4%BB%81%E5%A0%82%E8%B5%A4%E5%B0%8F%E8%B1%86%E8%96%8F%E7%B1%B3%E8%8C%AF%E8%8B%93%E7%A5%9B%E6%B9%BF%E8%8C%B6%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "同仁堂茯苓白术祛湿胶囊",
+        "link": "https://s.taobao.com/search?q=同仁堂茯苓白术祛湿胶囊",
+        "price": "约69-129元/瓶",
+        "brand": "同仁堂",
+        "shipping": "48小时内",
+        "hotReason": "药食同源选购指南推荐，主打茯苓白术经典成分，夏季祛湿调理需求高",
+        "goodKeywords": [
+          "成分经典",
+          "胶囊方便携带",
+          "无中药苦味",
+          "品牌可信"
+        ],
+        "badKeywords": [
+          "价格略高"
+        ],
+        "match": true,
+        "matchReason": "药食同源祛湿调理，品牌背书强，适合注重健康养生的女性",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%90%8C%E4%BB%81%E5%A0%82%E8%8C%AF%E8%8B%93%E7%99%BD%E6%9C%AF%E7%A5%9B%E6%B9%BF%E8%83%B6%E5%9B%8A%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "药食同源二十四节气养生茶",
+        "link": "https://s.taobao.com/search?q=药食同源二十四节气养生茶",
+        "price": "约39-69元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "淘宝药食同源养生茶Top500热销，顺时养生概念夏季祛湿需求旺",
+        "goodKeywords": [
+          "顺时养生",
+          "独立茶包",
+          "口感好",
+          "包装精致"
+        ],
+        "badKeywords": [
+          "部分口味偏淡"
+        ],
+        "match": true,
+        "matchReason": "药食同源养生茶，顺时祛湿，价格友好复购高",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%8D%AF%E9%A3%9F%E5%90%8C%E6%BA%90%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%8A%82%E6%B0%94%E5%85%BB%E7%94%9F%E8%8C%B6%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "细莫严选",
+        "name": "南极磷虾油凝胶糖果",
+        "link": "https://s.taobao.com/search?q=南极磷虾油凝胶糖果",
+        "price": "约104元/瓶",
+        "brand": "细莫自营",
+        "shipping": "48小时内",
+        "hotReason": "社群团购健康食品热销，中老年养生送礼方向，复购稳定",
+        "goodKeywords": [
+          "送礼体面",
+          "中老年适用",
+          "复购稳定",
+          "品质好"
+        ],
+        "badKeywords": [
+          "价格略高"
+        ],
+        "match": true,
+        "matchReason": "健康养生食品，适合送长辈父母，体面合宜",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%8D%97%E6%9E%81%E7%A3%B7%E8%99%BE%E6%B2%B9%E5%87%9D%E8%83%B6%E7%B3%96%E6%9E%9C%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "智能颈椎按摩仪",
+        "link": "https://s.taobao.com/search?q=智能颈椎按摩仪",
+        "price": "约99-199元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "七夕/送礼好物推荐高频，实用陪伴型礼品，适合送长辈与自用",
+        "goodKeywords": [
+          "缓解疲劳",
+          "操作简单",
+          "送礼体面",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "力度偏大"
+        ],
+        "match": true,
+        "matchReason": "实用小家电，提升生活质量，送礼自用两宜",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E6%99%BA%E8%83%BD%E9%A2%88%E6%A4%8E%E6%8C%89%E6%91%A9%E4%BB%AA%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "便携折叠咖啡机",
+        "link": "https://s.taobao.com/search?q=便携折叠咖啡机",
+        "price": "约129-259元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "七夕高质量好物推荐，实用小家电送礼场景增长",
+        "goodKeywords": [
+          "便携",
+          "颜值高",
+          "送礼有创意",
+          "操作方便"
+        ],
+        "badKeywords": [
+          "清洗略麻烦"
+        ],
+        "match": true,
+        "matchReason": "实用小家电，提升生活品质，送礼有创意",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E4%BE%BF%E6%90%BA%E6%8A%98%E5%8F%A0%E5%92%96%E5%95%A1%E6%9C%BA%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "身体香氛精华喷雾",
+        "link": "https://s.taobao.com/search?q=身体香氛精华喷雾",
+        "price": "约59-129元",
+        "brand": "薇格芮等",
+        "shipping": "48小时内",
+        "hotReason": "七夕礼物推荐清单热门，天然护肤个护方向，女性自用送礼两宜",
+        "goodKeywords": [
+          "香味持久",
+          "不黏腻",
+          "包装精致",
+          "送礼体面"
+        ],
+        "badKeywords": [
+          "香味偏浓"
+        ],
+        "match": true,
+        "matchReason": "天然护肤个护，女性自用送礼两宜，价格敏感友好",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%BA%AB%E4%BD%93%E9%A6%99%E6%B0%9B%E7%B2%BE%E5%8D%8E%E5%96%B7%E9%9B%BE%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "沐浴香氛礼盒",
+        "link": "https://s.taobao.com/search?q=沐浴香氛礼盒",
+        "price": "约79-159元",
+        "brand": "浔至等",
+        "shipping": "48小时内",
+        "hotReason": "七夕送礼好物推荐，体面礼盒装，适合女性及送长辈场景",
+        "goodKeywords": [
+          "礼盒体面",
+          "香味好闻",
+          "送礼合适",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "包装易压"
+        ],
+        "match": true,
+        "matchReason": "体面礼盒个护，适合七夕送礼与送长辈",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E6%B2%90%E6%B5%B4%E9%A6%99%E6%B0%9B%E7%A4%BC%E7%9B%92%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "乐高永生花系列",
+        "link": "https://s.taobao.com/search?q=乐高永生花系列",
+        "price": "约199-399元",
+        "brand": "乐高",
+        "shipping": "48小时内",
+        "hotReason": "七夕礼物推荐创意款，永生花替代鲜花，保存时间长，送礼有心意",
+        "goodKeywords": [
+          "创意有心意",
+          "保存时间长",
+          "品牌正品",
+          "送礼体面"
+        ],
+        "badKeywords": [
+          "拼装耗时"
+        ],
+        "match": true,
+        "matchReason": "创意体面礼品，七夕送礼有心意，品牌知名度高",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E4%B9%90%E9%AB%98%E6%B0%B8%E7%94%9F%E8%8A%B1%E7%B3%BB%E5%88%97%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
