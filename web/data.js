@@ -1,5 +1,298 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-16",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "南京同仁堂五指毛桃茯苓祛湿茶",
+        "platform": "京东",
+        "price": "约39-59元/盒",
+        "brand": "南京同仁堂",
+        "hotReason": "京东祛湿茶热销榜常客，10万+条评论，药食同源祛湿需求夏季旺盛",
+        "image": ""
+      },
+      {
+        "name": "南京同仁堂陈皮山楂茯苓茶",
+        "platform": "京东",
+        "price": "约29-49元/盒",
+        "brand": "南京同仁堂",
+        "hotReason": "2万+条评论，祛湿健脾刮油概念受女性欢迎，夏季祛湿+轻体双重需求",
+        "image": ""
+      },
+      {
+        "name": "药食同源养生茶（二十四节气茶方）",
+        "platform": "淘宝",
+        "price": "约49.8元/套",
+        "brand": "二十四节气养生",
+        "hotReason": "淘宝药食同源养生茶Top500，顺时养生概念契合夏季祛湿",
+        "image": ""
+      },
+      {
+        "name": "希亦ACE Pro内裤清洗机",
+        "platform": "淘宝",
+        "price": "约200-300元",
+        "brand": "希亦",
+        "hotReason": "知乎百元平价小家电推荐热门，女性私护清洁场景刚需",
+        "image": ""
+      },
+      {
+        "name": "美菱平价电饭煲",
+        "platform": "淘宝",
+        "price": "约79-99元",
+        "brand": "美菱",
+        "hotReason": "百元内平价小家电推荐，租房/小家庭实用，性价比高",
+        "image": ""
+      },
+      {
+        "name": "女性私密益生菌（蔓越莓/乳酸菌）",
+        "platform": "细莫严选",
+        "price": "约149元/3盒",
+        "brand": "细莫自营",
+        "hotReason": "社交电商平台女性私护益生菌热销，夏季私护养护需求上升",
+        "image": ""
+      },
+      {
+        "name": "南极磷虾油凝胶糖果",
+        "platform": "细莫严选",
+        "price": "约104元/瓶",
+        "brand": "细莫自营",
+        "hotReason": "养生爆品趋势，磷虾油成分受中老年及女性关注",
+        "image": ""
+      },
+      {
+        "name": "美的手持式吸尘器VS04K1-FW",
+        "platform": "京东",
+        "price": "约199元",
+        "brand": "美的",
+        "hotReason": "知乎平价小家电合集推荐，低音降噪、多刷头，家居清洁实用",
+        "image": ""
+      },
+      {
+        "name": "空气净化器（平价入门款）",
+        "platform": "京东",
+        "price": "约200-400元",
+        "brand": "多个品牌",
+        "hotReason": "夏季空气质量关注，小家电推荐清单常客，提升居家生活质量",
+        "image": ""
+      },
+      {
+        "name": "除湿机（小型家用）",
+        "platform": "京东",
+        "price": "约200-500元",
+        "brand": "多个品牌",
+        "hotReason": "盛夏祛湿季，南方潮湿地区刚需，小家电推荐热门",
+        "image": ""
+      },
+      {
+        "name": "电炖锅/养生炖盅",
+        "platform": "淘宝",
+        "price": "约99-199元",
+        "brand": "苏泊尔/美的等",
+        "hotReason": "养生食补场景，夏季炖汤祛湿，平价小家电推荐",
+        "image": ""
+      },
+      {
+        "name": "药食同源祛湿茶饮（五指毛桃茯苓茶）",
+        "platform": "什么值得买",
+        "price": "约30-60元",
+        "brand": "健乐计划等",
+        "hotReason": "什么值得买品牌对比推荐，适合长期饮用，夏季祛湿需求",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿·温养身心",
+      "reason": "盛夏湿气重，女性及家庭祛湿养生需求旺盛，结合药食同源茶饮、私护益生菌、平价小家电与送礼好物，主打高性价比与实用场景",
+      "zones": [
+        {
+          "zone": "祛湿养生茶饮专区",
+          "products": [
+            "南京同仁堂五指毛桃茯苓祛湿茶",
+            "南京同仁堂陈皮山楂茯苓茶",
+            "药食同源二十四节气养生茶",
+            "赤小豆薏米茯苓茶（独立茶包）"
+          ]
+        },
+        {
+          "zone": "女性私护养护专区",
+          "products": [
+            "女性私密益生菌（蔓越莓/乳酸菌）",
+            "温和型私护护理凝胶",
+            "私密灸（非爱善天使自有）"
+          ]
+        },
+        {
+          "zone": "家居小家电·提升生活品质专区",
+          "products": [
+            "希亦ACE Pro内裤清洗机",
+            "美菱平价电饭煲",
+            "美的手持式吸尘器VS04K1-FW",
+            "小型除湿机",
+            "电炖锅/养生炖盅"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "女性私密益生菌（蔓越莓/乳酸菌）",
+          "platform": "细莫严选",
+          "price": "约149元/3盒",
+          "brand": "细莫自营",
+          "shipping": "48小时内",
+          "reason": "女性私护益生菌热销，夏季私护养护刚需，复购率高",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%A5%B3%E6%80%A7%E7%A7%81%E5%AF%86%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BC%88%E8%94%93%E8%B6%8A%E8%8E%93/%E4%B9%B3%E9%85%B8%E8%8F%8C%EF%BC%89%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "希亦ACE Pro内裤清洗机",
+          "platform": "淘宝",
+          "price": "约200-300元",
+          "brand": "希亦",
+          "shipping": "48小时内",
+          "reason": "知乎平价小家电推荐热门，女性私护清洁场景刚需，提升生活品质",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%B8%8C%E4%BA%A6ACE%20Pro%E5%86%85%E8%A3%A4%E6%B8%85%E6%B4%97%E6%9C%BA%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "美菱平价电饭煲",
+          "platform": "淘宝",
+          "price": "约79-99元",
+          "brand": "美菱",
+          "shipping": "48小时内",
+          "reason": "百元内平价小家电，租房/小家庭实用，性价比高，价格敏感友好",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%BE%8E%E8%8F%B1%E5%B9%B3%E4%BB%B7%E7%94%B5%E9%A5%AD%E7%85%B2%3C/text%3E%3C/svg%3E"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "京东",
+        "name": "南京同仁堂陈皮山楂茯苓茶",
+        "link": "https://www.jd.com/hotitem/13205c1b0aea974d982d.html",
+        "price": "约29-49元/盒",
+        "brand": "南京同仁堂",
+        "shipping": "48小时内",
+        "hotReason": "2万+条评论，祛湿健脾刮油概念受女性欢迎，夏季祛湿+轻体双重需求",
+        "goodKeywords": [
+          "健脾祛湿",
+          "山楂开胃",
+          "性价比高",
+          "独立茶包"
+        ],
+        "badKeywords": [
+          "味道偏酸"
+        ],
+        "match": true,
+        "matchReason": "药食同源祛湿茶，女性祛湿轻体需求，价格敏感友好",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%8D%97%E4%BA%AC%E5%90%8C%E4%BB%81%E5%A0%82%E9%99%88%E7%9A%AE%E5%B1%B1%E6%A5%82%E8%8C%AF%E8%8B%93%E8%8C%B6%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "细莫严选",
+        "name": "女性私密益生菌（蔓越莓/乳酸菌）",
+        "link": "https://yth.ximogo.com/shop/",
+        "price": "约149元/3盒",
+        "brand": "细莫自营",
+        "shipping": "48小时内",
+        "hotReason": "社交电商平台女性私护益生菌热销，夏季私护养护需求上升",
+        "goodKeywords": [
+          "私护养护",
+          "蔓越莓口味",
+          "独立条装",
+          "复购率高"
+        ],
+        "badKeywords": [
+          "效果因人而异"
+        ],
+        "match": true,
+        "matchReason": "女性私护益生菌，非棉品非爱善天使自有，契合私护养护需求",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%A5%B3%E6%80%A7%E7%A7%81%E5%AF%86%E7%9B%8A%E7%94%9F%E8%8F%8C%EF%BC%88%E8%94%93%E8%B6%8A%E8%8E%93/%E4%B9%B3%E9%85%B8%E8%8F%8C%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "希亦ACE Pro内裤清洗机",
+        "link": "https://s.taobao.com/search?q=希亦ACE+Pro内裤清洗机",
+        "price": "约200-300元",
+        "brand": "希亦",
+        "shipping": "48小时内",
+        "hotReason": "知乎百元平价小家电推荐热门，女性私护清洁场景刚需",
+        "goodKeywords": [
+          "清洗干净",
+          "杀菌消毒",
+          "小巧不占地",
+          "解放双手"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "女性私护清洁小家电，提升生活品质，价格适中",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%B8%8C%E4%BA%A6ACE%20Pro%E5%86%85%E8%A3%A4%E6%B8%85%E6%B4%97%E6%9C%BA%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "美菱平价电饭煲",
+        "link": "https://s.taobao.com/search?q=美菱平价电饭煲",
+        "price": "约79-99元",
+        "brand": "美菱",
+        "shipping": "48小时内",
+        "hotReason": "百元内平价小家电推荐，租房/小家庭实用，性价比高",
+        "goodKeywords": [
+          "价格实惠",
+          "煮饭香",
+          "操作简单",
+          "颜值不错"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "平价实用小家电，价格敏感友好，适合县城家庭",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%BE%8E%E8%8F%B1%E5%B9%B3%E4%BB%B7%E7%94%B5%E9%A5%AD%E7%85%B2%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "美的手持式吸尘器VS04K1-FW",
+        "link": "https://s.taobao.com/search?q=美的手持式吸尘器VS04K1-FW",
+        "price": "约199元",
+        "brand": "美的",
+        "shipping": "48小时内",
+        "hotReason": "知乎平价小家电合集推荐，低音降噪、多刷头，家居清洁实用",
+        "goodKeywords": [
+          "吸力够用",
+          "轻便",
+          "低噪音",
+          "多刷头"
+        ],
+        "badKeywords": [
+          "续航一般"
+        ],
+        "match": true,
+        "matchReason": "平价实用小家电，家居清洁好物，品牌可信",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%BE%8E%E7%9A%84%E6%89%8B%E6%8C%81%E5%BC%8F%E5%90%B8%E5%B0%98%E5%99%A8VS04K1-FW%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "空气净化器（平价入门款）",
+        "link": "https://s.taobao.com/search?q=空气净化器平价入门",
+        "price": "约200-400元",
+        "brand": "多个品牌",
+        "shipping": "48小时内",
+        "hotReason": "夏季空气质量关注，小家电推荐清单常客，提升居家生活质量",
+        "goodKeywords": [
+          "净化效果好",
+          "静音",
+          "滤芯可换",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "滤芯成本"
+        ],
+        "match": true,
+        "matchReason": "家居小家电，提升生活质量，价格适中",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%A9%BA%E6%B0%94%E5%87%80%E5%8C%96%E5%99%A8%EF%BC%88%E5%B9%B3%E4%BB%B7%E5%85%A5%E9%97%A8%E6%AC%BE%EF%BC%89%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
