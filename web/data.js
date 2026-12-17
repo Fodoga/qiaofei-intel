@@ -1,5 +1,262 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-17",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类与品牌黑名单",
+    "trending": [
+      {
+        "name": "女性私密益生菌（蔓越莓/乳酸菌）",
+        "platform": "细莫严选",
+        "price": "约149元/3盒",
+        "brand": "细莫自营",
+        "hotReason": "社交电商平台自营爆款，女性私护健康需求持续上升，复购率高",
+        "image": ""
+      },
+      {
+        "name": "南极磷虾油凝胶糖果",
+        "platform": "细莫严选",
+        "price": "约104元/瓶",
+        "brand": "细莫自营",
+        "hotReason": "养生食补趋势品，中老年及女性心脑血管养护需求驱动",
+        "image": ""
+      },
+      {
+        "name": "苏泊尔平价大容量电饭煲",
+        "platform": "京东",
+        "price": "约279元活动价",
+        "brand": "苏泊尔",
+        "hotReason": "双12热门实用小家电盘点推荐，家用刚需，价格亲民",
+        "image": ""
+      },
+      {
+        "name": "灵芝粉",
+        "platform": "京东",
+        "price": "约百元区间",
+        "brand": "同仁堂等",
+        "hotReason": "2026养生爆品，京东平台灵芝粉成交额同比增长显著，送礼自用两宜",
+        "image": ""
+      },
+      {
+        "name": "低GI健康食品",
+        "platform": "叮咚买菜",
+        "price": "约30-80元",
+        "brand": "多品牌",
+        "hotReason": "低GI商品半年GMV突破1.7亿，健康饮食趋势明确",
+        "image": ""
+      },
+      {
+        "name": "希亦ACE Pro内裤清洗机",
+        "platform": "淘宝",
+        "price": "约300-500元",
+        "brand": "希亦",
+        "hotReason": "平价实用小家电推荐榜常客，女性私护清洁场景刚需",
+        "image": ""
+      },
+      {
+        "name": "美菱平价电饭煲",
+        "platform": "淘宝",
+        "price": "约百元内",
+        "brand": "美菱",
+        "hotReason": "百元左右实用小家电推荐，租房/小家庭高性价比之选",
+        "image": ""
+      },
+      {
+        "name": "360可视门铃5 Pro",
+        "platform": "京东",
+        "price": "约200-300元",
+        "brand": "360",
+        "hotReason": "提升居家安全感的小家电，知乎/种草榜推荐",
+        "image": ""
+      },
+      {
+        "name": "空气净化器（平价入门款）",
+        "platform": "京东",
+        "price": "约300-600元",
+        "brand": "多品牌",
+        "hotReason": "实用小家电推荐合集常客，雾霾季/装修季需求上升",
+        "image": ""
+      },
+      {
+        "name": "电炖锅/养生炖盅",
+        "platform": "淘宝",
+        "price": "约100-200元",
+        "brand": "多品牌",
+        "hotReason": "养生食补场景驱动，炖汤炖粥实用小家电",
+        "image": ""
+      },
+      {
+        "name": "除湿机（小型家用）",
+        "platform": "京东",
+        "price": "约200-400元",
+        "brand": "多品牌",
+        "hotReason": "盛夏祛湿需求，南方潮湿地区刚需小家电",
+        "image": ""
+      },
+      {
+        "name": "平价潮流生活电器（入门款）",
+        "platform": "淘宝",
+        "price": "约50-150元",
+        "brand": "多品牌",
+        "hotReason": "2026平价潮流生活电器推荐清单，提升居家幸福感",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿·温养身心",
+      "reason": "盛夏湿气重，女性易疲劳、水肿、私护不适；结合祛湿食补、私护养护与提升生活质量的实用小家电，满足县城女性家庭健康与体面送礼需求",
+      "zones": [
+        {
+          "zone": "祛湿温养食补专区",
+          "products": [
+            "五指毛桃茯苓祛湿茶",
+            "赤小豆薏米茯苓茶",
+            "陈皮茯苓山药粉",
+            "灵芝粉"
+          ]
+        },
+        {
+          "zone": "女性私护健康专区",
+          "products": [
+            "女性私密益生菌",
+            "温和型私护护理凝胶",
+            "私密灸（非爱善天使自有）"
+          ]
+        },
+        {
+          "zone": "居家实用小家电专区",
+          "products": [
+            "苏泊尔平价大容量电饭煲",
+            "电炖锅/养生炖盅",
+            "小型除湿机",
+            "空气净化器（平价入门款）"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "灵芝粉",
+          "platform": "京东",
+          "price": "约百元区间",
+          "brand": "同仁堂等",
+          "shipping": "48小时内",
+          "reason": "2026养生爆品，京东成交额同比增长显著，送礼自用两宜，契合县城女性养生需求",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%81%B5%E8%8A%9D%E7%B2%89%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "陈皮茯苓山药粉",
+          "platform": "淘宝",
+          "price": "约30-60元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "药食同源祛湿食补，独立小袋方便冲泡，价格敏感友好",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E9%99%88%E7%9A%AE%E8%8C%AF%E8%8B%93%E5%B1%B1%E8%8D%AF%E7%B2%89%3C/text%3E%3C/svg%3E"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "京东",
+        "name": "灵芝粉",
+        "link": "https://s.taobao.com/search?q=灵芝粉",
+        "price": "约百元区间",
+        "brand": "同仁堂等",
+        "shipping": "48小时内",
+        "hotReason": "2026养生爆品，京东平台灵芝粉成交额同比增长显著，中老年及女性养生送礼需求旺盛",
+        "goodKeywords": [
+          "增强免疫",
+          "送礼体面",
+          "粉质细腻"
+        ],
+        "badKeywords": [
+          "口感微苦"
+        ],
+        "match": true,
+        "matchReason": "契合县城女性养生食补与送长辈场景，高性价比",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%81%B5%E8%8A%9D%E7%B2%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "陈皮茯苓山药粉",
+        "link": "https://s.taobao.com/search?q=陈皮茯苓山药粉",
+        "price": "约30-60元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "药食同源祛湿食补，独立小袋方便冲泡，价格敏感友好",
+        "goodKeywords": [
+          "冲泡方便",
+          "祛湿养胃",
+          "独立小袋"
+        ],
+        "badKeywords": [
+          "口感偏淡"
+        ],
+        "match": true,
+        "matchReason": "药食同源祛湿食补，契合盛夏祛湿温养主题",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E9%99%88%E7%9A%AE%E8%8C%AF%E8%8B%93%E5%B1%B1%E8%8D%AF%E7%B2%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "京东",
+        "name": "360可视门铃5 Pro",
+        "link": "https://s.taobao.com/search?q=360可视门铃5 Pro",
+        "price": "约200-300元",
+        "brand": "360",
+        "shipping": "48小时内",
+        "hotReason": "提升居家安全感的小家电，知乎/种草榜推荐",
+        "goodKeywords": [
+          "安装简单",
+          "画质清晰",
+          "安全感强"
+        ],
+        "badKeywords": [
+          "需充电"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的家居好物，适合家庭安全场景",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E360%E5%8F%AF%E8%A7%86%E9%97%A8%E9%93%835%20Pro%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "低GI健康食品组合",
+        "link": "https://s.taobao.com/search?q=低GI健康食品",
+        "price": "约30-80元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "低GI商品半年GMV突破1.7亿，健康饮食趋势明确",
+        "goodKeywords": [
+          "健康低糖",
+          "饱腹感强",
+          "适合控糖"
+        ],
+        "badKeywords": [
+          "口感偏粗"
+        ],
+        "match": true,
+        "matchReason": "健康养生食补方向，契合县城女性健康需求",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E4%BD%8EGI%E5%81%A5%E5%BA%B7%E9%A3%9F%E5%93%81%E7%BB%84%E5%90%88%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "平价潮流生活电器（入门款）",
+        "link": "https://s.taobao.com/search?q=平价潮流生活电器",
+        "price": "约50-150元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "2026平价潮流生活电器推荐清单，提升居家幸福感",
+        "goodKeywords": [
+          "颜值高",
+          "实用",
+          "价格亲民"
+        ],
+        "badKeywords": [
+          "功能单一"
+        ],
+        "match": true,
+        "matchReason": "平价实用小家电，提升居家生活质量",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%B9%B3%E4%BB%B7%E6%BD%AE%E6%B5%81%E7%94%9F%E6%B4%BB%E7%94%B5%E5%99%A8%EF%BC%88%E5%85%A5%E9%97%A8%E6%AC%BE%EF%BC%89%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
