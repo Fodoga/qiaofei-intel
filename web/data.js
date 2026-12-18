@@ -1,5 +1,253 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-18",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "女性益生菌（私密养护方向）",
+        "platform": "细莫严选",
+        "price": "约149元/3盒",
+        "brand": "细莫自营",
+        "hotReason": "社交电商平台自营爆款，主打女性私密健康，复购率高，契合县城女性健康养护需求",
+        "image": ""
+      },
+      {
+        "name": "肠道益生菌",
+        "platform": "细莫严选",
+        "price": "约109元/3盒",
+        "brand": "细莫自营",
+        "hotReason": "家庭健康常备品，改善消化吸收，适合全家共享，平台自营品质背书",
+        "image": ""
+      },
+      {
+        "name": "南极磷虾油凝胶糖果",
+        "platform": "细莫严选",
+        "price": "约104元/瓶",
+        "brand": "细莫自营",
+        "hotReason": "春季特惠活动带动，中老年及女性养生需求旺盛，送礼自用两宜",
+        "image": ""
+      },
+      {
+        "name": "灵芝粉",
+        "platform": "京东",
+        "price": "约50-150元",
+        "brand": "同仁堂等",
+        "hotReason": "2026年养生爆品，京东平台灵芝粉成交额同比增长显著，中老年送礼热门",
+        "image": ""
+      },
+      {
+        "name": "低GI健康食品",
+        "platform": "叮咚买菜/淘宝",
+        "price": "约20-80元",
+        "brand": "多品牌",
+        "hotReason": "低GI商品半年GMV突破1.7亿，健康饮食趋势明显，适合控糖人群",
+        "image": ""
+      },
+      {
+        "name": "智能恒温保温杯垫",
+        "platform": "淘宝",
+        "price": "约50-80元",
+        "brand": "多品牌",
+        "hotReason": "2026十大平价幸福感好物推荐，上班族学生党刚需，冬季热饮场景",
+        "image": ""
+      },
+      {
+        "name": "平价收纳好物（桌面/厨房）",
+        "platform": "淘宝/1688",
+        "price": "约10-50元",
+        "brand": "多品牌",
+        "hotReason": "租房党、居家女孩必备，提升生活质感，价格敏感友好",
+        "image": ""
+      },
+      {
+        "name": "七夕创意礼物（香氛/实用小家电）",
+        "platform": "淘宝",
+        "price": "约50-200元",
+        "brand": "多品牌",
+        "hotReason": "七夕送礼需求旺盛，实用小众礼盒受年轻情侣青睐，高频日常可用",
+        "image": ""
+      },
+      {
+        "name": "厨房小工具（高颜值实用）",
+        "platform": "1688",
+        "price": "约1.59元起",
+        "brand": "多品牌",
+        "hotReason": "2026春季厨房好物TOP10，收纳达人推荐，低价高性价比",
+        "image": ""
+      },
+      {
+        "name": "能上飞机的充电宝（20000毫安内）",
+        "platform": "淘宝",
+        "price": "约50-100元",
+        "brand": "多品牌",
+        "hotReason": "出行刚需，平价实用，学生党及上班族必备",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿·温养身心",
+      "reason": "盛夏湿气重，县城女性注重祛湿养生，同时兼顾家庭健康与实用家居好物，结合七夕送礼需求，精选高性价比、复购率高的产品",
+      "zones": [
+        {
+          "zone": "祛湿养生专区",
+          "products": [
+            "赤小豆薏米茯苓茶",
+            "五指毛桃茯苓祛湿茶",
+            "陈皮茯苓山药粉"
+          ]
+        },
+        {
+          "zone": "女性健康养护专区",
+          "products": [
+            "女性私护益生菌",
+            "温和型私护护理凝胶",
+            "私密灸"
+          ]
+        },
+        {
+          "zone": "家居实用好物专区",
+          "products": [
+            "智能恒温保温杯垫",
+            "多功能养生壶",
+            "平价收纳好物"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "赤小豆薏米茯苓茶",
+          "platform": "拼多多",
+          "price": "约20-40元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "盛夏祛湿经典茶饮，价格亲民，独立茶包方便冲泡，家庭常备",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e02e24%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e02e24%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e02e24%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%B5%A4%E5%B0%8F%E8%B1%86%E8%96%8F%E7%B1%B3%E8%8C%AF%E8%8B%93%E8%8C%B6%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "多功能养生壶",
+          "platform": "淘宝",
+          "price": "约80-150元",
+          "brand": "九阳/苏泊尔等",
+          "shipping": "48小时内",
+          "reason": "煮茶炖煮一壶多用，适合家庭养生场景，性价比高",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%A4%9A%E5%8A%9F%E8%83%BD%E5%85%BB%E7%94%9F%E5%A3%B6%3C/text%3E%3C/svg%3E"
+        },
+        {
+          "name": "平价收纳好物（桌面/厨房）",
+          "platform": "1688",
+          "price": "约10-50元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "提升家居整洁度，价格敏感友好，租房党必备",
+          "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%B9%B3%E4%BB%B7%E6%94%B6%E7%BA%B3%E5%A5%BD%E7%89%A9%EF%BC%88%E6%A1%8C%E9%9D%A2/%E5%8E%A8%E6%88%BF%EF%BC%89%3C/text%3E%3C/svg%3E"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "细莫严选",
+        "name": "肠道益生菌",
+        "link": "https://www.ximogo.com/",
+        "price": "约109元/3盒",
+        "brand": "细莫自营",
+        "shipping": "48小时内",
+        "hotReason": "家庭健康常备品，改善消化吸收，平台自营品质保障",
+        "goodKeywords": [
+          "改善消化",
+          "家庭常备",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "效果因人而异"
+        ],
+        "match": true,
+        "matchReason": "适合全家健康养护，价格适中，复购率高",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%82%A0%E9%81%93%E7%9B%8A%E7%94%9F%E8%8F%8C%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "1688",
+        "name": "平价收纳好物（桌面/厨房）",
+        "link": "https://www.1688.com/?keywords=平价收纳好物",
+        "price": "约10-50元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "租房党、居家女孩必备，提升生活质感，价格敏感友好",
+        "goodKeywords": [
+          "实用",
+          "便宜",
+          "整洁"
+        ],
+        "badKeywords": [
+          "材质一般"
+        ],
+        "match": true,
+        "matchReason": "家居好物，价格敏感友好，提升生活质量",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%B9%B3%E4%BB%B7%E6%94%B6%E7%BA%B3%E5%A5%BD%E7%89%A9%EF%BC%88%E6%A1%8C%E9%9D%A2/%E5%8E%A8%E6%88%BF%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "七夕创意礼物（香氛/实用小家电）",
+        "link": "https://s.taobao.com/search?q=七夕创意礼物",
+        "price": "约50-200元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "七夕送礼需求旺盛，实用小众礼盒受年轻情侣青睐，高频日常可用",
+        "goodKeywords": [
+          "仪式感",
+          "实用",
+          "包装精美"
+        ],
+        "badKeywords": [
+          "撞款"
+        ],
+        "match": true,
+        "matchReason": "节日送礼场景，体面合宜，价格适中",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E4%B8%83%E5%A4%95%E5%88%9B%E6%84%8F%E7%A4%BC%E7%89%A9%EF%BC%88%E9%A6%99%E6%B0%9B/%E5%AE%9E%E7%94%A8%E5%B0%8F%E5%AE%B6%E7%94%B5%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "1688",
+        "name": "厨房小工具（高颜值实用）",
+        "link": "https://www.1688.com/?keywords=厨房小工具",
+        "price": "约1.59元起",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "2026春季厨房好物TOP10，收纳达人推荐，低价高性价比",
+        "goodKeywords": [
+          "便宜",
+          "实用",
+          "颜值高"
+        ],
+        "badKeywords": [
+          "质量参差"
+        ],
+        "match": true,
+        "matchReason": "家居实用小工具，价格极低，适合凑单或自用",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%8E%A8%E6%88%BF%E5%B0%8F%E5%B7%A5%E5%85%B7%EF%BC%88%E9%AB%98%E9%A2%9C%E5%80%BC%E5%AE%9E%E7%94%A8%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "能上飞机的充电宝（20000毫安内）",
+        "link": "https://s.taobao.com/search?q=能上飞机的充电宝",
+        "price": "约50-100元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "出行刚需，平价实用，学生党及上班族必备",
+        "goodKeywords": [
+          "便携",
+          "容量大",
+          "安全"
+        ],
+        "badKeywords": [
+          "重量偏重"
+        ],
+        "match": true,
+        "matchReason": "实用小家电，适合开学季学生党及日常出行",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E8%83%BD%E4%B8%8A%E9%A3%9E%E6%9C%BA%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%EF%BC%8820000%E6%AF%AB%E5%AE%89%E5%86%85%EF%BC%89%3C/text%3E%3C/svg%3E"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类与品牌黑名单",
