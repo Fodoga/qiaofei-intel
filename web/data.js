@@ -1,5 +1,304 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-21",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "鸳鸯胆电压力锅（差异化内胆）",
+        "platform": "1688",
+        "price": "约120-260元",
+        "brand": "韩派电器等源头工厂",
+        "hotReason": "社交电商种草带动，源头工厂支持一件代发，厨房小家电一站式采购热度高",
+        "image": ""
+      },
+      {
+        "name": "药食同源养生水/草本茶（红豆薏米枸杞红枣）",
+        "platform": "淘宝",
+        "price": "约19-59元",
+        "brand": "同仁堂/羊爸爸等",
+        "hotReason": "中式养生水市场热门成分集中在红豆、薏米、枸杞、红枣，祛湿赛道承上启下带动茶饮消费",
+        "image": ""
+      },
+      {
+        "name": "药食同源破壁粉剂（即冲即饮）",
+        "platform": "淘宝",
+        "price": "约29-79元",
+        "brand": "多品牌",
+        "hotReason": "年轻人食补热潮，粉剂便携易存、无需熬煮，吸收率与便利性受青睐",
+        "image": ""
+      },
+      {
+        "name": "宿舍实用小电锅（低功率）",
+        "platform": "淘宝",
+        "price": "约49-129元",
+        "brand": "荣事达等",
+        "hotReason": "开学季住校生/租房党刚需，功率适配宿舍，性价比高、使用频率高",
+        "image": ""
+      },
+      {
+        "name": "高速挂腰小风扇（便携）",
+        "platform": "淘宝",
+        "price": "约39-99元",
+        "brand": "西圣等",
+        "hotReason": "开学季好物榜单高频出现，夏季通勤/户外实用性强",
+        "image": ""
+      },
+      {
+        "name": "高颜值厨房小家电（节日大促史低）",
+        "platform": "淘宝",
+        "price": "约99-299元",
+        "brand": "北鼎等",
+        "hotReason": "节日大促特辑推动，颜值与实用性兼具，适合送礼与自用",
+        "image": ""
+      },
+      {
+        "name": "家居清洁收纳神器（低至几元）",
+        "platform": "1688",
+        "price": "约3-29元",
+        "brand": "源头工厂",
+        "hotReason": "1688好物清单实测盘点，家居日用性价比直观，收纳清洁覆盖厨房卫浴",
+        "image": ""
+      },
+      {
+        "name": "送妈妈/女性长辈滋养礼盒（燕麦/桂圆红枣）",
+        "platform": "淘宝",
+        "price": "约59-159元",
+        "brand": "桂格等",
+        "hotReason": "节日送礼场景驱动，红黑滋养食材礼盒体面合宜，适合送长辈",
+        "image": ""
+      },
+      {
+        "name": "实用高级感七夕/节日礼物（香氛/小家电）",
+        "platform": "淘宝",
+        "price": "约78-199元",
+        "brand": "多品牌",
+        "hotReason": "节日礼物榜单热销，实用+高级感受女性用户欢迎",
+        "image": ""
+      },
+      {
+        "name": "学生文具与宿舍收纳好物",
+        "platform": "1688",
+        "price": "约5-49元",
+        "brand": "多品牌",
+        "hotReason": "开学季备货攻略热推，文具、宿舍收纳、数码配件三类刚需",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿·开学焕新·孝心礼遇周",
+      "reason": "盛夏湿热叠加开学季与送长辈场景，围绕祛湿温养食补、宿舍/家居实用小家电、体面孝心礼品三条线选品，兼顾价格敏感与高复购",
+      "zones": [
+        {
+          "zone": "祛湿温养食补专区",
+          "products": [
+            "红豆薏米芡实茶（独立茶包）",
+            "药食同源破壁粉剂（即冲即饮）",
+            "桂圆红枣莲子百合汤料包"
+          ]
+        },
+        {
+          "zone": "开学季宿舍焕新专区",
+          "products": [
+            "低功率宿舍小电锅",
+            "高速挂腰小风扇",
+            "桌面收纳盒套装"
+          ]
+        },
+        {
+          "zone": "送长辈孝心礼遇专区",
+          "products": [
+            "即食燕麦片滋养礼盒",
+            "檀木按摩梳礼盒",
+            "大容量保温壶"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "红豆薏米芡实茶（独立茶包）",
+          "platform": "拼多多",
+          "price": "约19-39元",
+          "brand": "多品牌",
+          "shipping": "48小时内",
+          "reason": "祛湿赛道高复购，独立茶包便携，价格敏感友好",
+          "image": "https://img06.weeecdn.com/item/image/497/368/2FD24AAB74AFD4D7.jpeg"
+        },
+        {
+          "name": "低功率宿舍小电锅",
+          "platform": "淘宝",
+          "price": "约49-129元",
+          "brand": "荣事达等",
+          "shipping": "48小时内",
+          "reason": "开学季刚需，功率适配宿舍，性价比高",
+          "image": "https://img.alicdn.com/imgextra/i3/2726745278/O1CN01lwFe6K1orNWdSycR7_!!2726745278.jpg_q50.jpg_.webp"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "拼多多",
+        "name": "红豆薏米芡实茶（独立茶包）",
+        "link": "https://mobile.yangkeduo.com/search_result.html?search_key=红豆薏米芡实茶",
+        "price": "约19-39元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "祛湿赛道热门成分红豆薏米，独立茶包复购高，榜单热销",
+        "goodKeywords": [
+          "祛湿",
+          "方便",
+          "口感好"
+        ],
+        "badKeywords": [
+          "味道淡"
+        ],
+        "match": true,
+        "matchReason": "契合盛夏祛湿温养与价格敏感人群",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e02e24%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e02e24%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e02e24%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E7%BA%A2%E8%B1%86%E8%96%8F%E7%B1%B3%E8%8A%A1%E5%AE%9E%E8%8C%B6%EF%BC%88%E7%8B%AC%E7%AB%8B%E8%8C%B6%E5%8C%85%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "淘宝",
+        "name": "药食同源破壁粉剂（即冲即饮）",
+        "link": "https://s.taobao.com/search?q=药食同源破壁粉剂",
+        "price": "约29-79元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "年轻人食补热潮，粉剂便携易存、无需熬煮，吸收率受关注",
+        "goodKeywords": [
+          "即冲即饮",
+          "便携",
+          "细腻"
+        ],
+        "badKeywords": [
+          "结块"
+        ],
+        "match": true,
+        "matchReason": "药食同源食补方向，适合养生人群",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2219887787105/O1CN01D1sTR0a3LYC1chua_!!4611686018427386977-0-item_pic.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "桂圆红枣莲子百合汤料包",
+        "link": "https://s.taobao.com/search?q=桂圆红枣莲子百合汤料包",
+        "price": "约19-49元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "送长辈滋养礼盒热销，红黑滋养食材组合受欢迎",
+        "goodKeywords": [
+          "料足",
+          "方便",
+          "滋补"
+        ],
+        "badKeywords": [
+          "偏甜"
+        ],
+        "match": true,
+        "matchReason": "温养食补且适合送长辈",
+        "image": "https://cdn.yamibuy.net/item/b8689866164560f23cde5d4fedb3454d_640x480.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "低功率宿舍小电锅",
+        "link": "https://s.taobao.com/search?q=低功率宿舍小电锅",
+        "price": "约49-129元",
+        "brand": "荣事达等",
+        "shipping": "48小时内",
+        "hotReason": "开学季住校生/租房党刚需，功率适配宿舍，性价比高",
+        "goodKeywords": [
+          "小巧",
+          "不跳闸",
+          "好用"
+        ],
+        "badKeywords": [
+          "容量小"
+        ],
+        "match": true,
+        "matchReason": "开学季实用小家电，价格友好",
+        "image": "https://img.alicdn.com/imgextra/i3/2726745278/O1CN01lwFe6K1orNWdSycR7_!!2726745278.jpg_q50.jpg_.webp"
+      },
+      {
+        "platform": "1688",
+        "name": "桌面收纳盒套装",
+        "link": "https://www.1688.com/?keywords=桌面收纳盒套装",
+        "price": "约5-29元",
+        "brand": "源头工厂",
+        "shipping": "48小时内",
+        "hotReason": "1688家居好物清单热推，收纳清洁性价比直观",
+        "goodKeywords": [
+          "便宜",
+          "实用",
+          "结实"
+        ],
+        "badKeywords": [
+          "有异味"
+        ],
+        "match": true,
+        "matchReason": "开学季宿舍收纳刚需，价格敏感友好",
+        "image": "https://img06.weeecdn.com/item/image/283/784/3DB5D7063650DBA9.jpeg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "高颜值厨房小家电（节日大促款）",
+        "link": "https://s.taobao.com/search?q=高颜值厨房小家电",
+        "price": "约99-299元",
+        "brand": "北鼎等",
+        "shipping": "48小时内",
+        "hotReason": "节日大促特辑推动，颜值与实用性兼具",
+        "goodKeywords": [
+          "颜值高",
+          "好用",
+          "送礼"
+        ],
+        "badKeywords": [
+          "价格偏高"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的实用小家电，适合送礼",
+        "image": "https://i.ytimg.com/vi/nwf-LKexswY/maxresdefault.jpg"
+      },
+      {
+        "platform": "1688",
+        "name": "家居清洁收纳神器（低至几元）",
+        "link": "https://www.1688.com/?keywords=家居清洁收纳神器",
+        "price": "约3-29元",
+        "brand": "源头工厂",
+        "shipping": "48小时内",
+        "hotReason": "1688好物清单实测盘点，家居日用性价比直观",
+        "goodKeywords": [
+          "便宜",
+          "好用",
+          "清洁力强"
+        ],
+        "badKeywords": [
+          "易坏"
+        ],
+        "match": true,
+        "matchReason": "价格敏感友好，家居实用高复购",
+        "image": "https://am.zdmimg.com/201909/23/5d883cda6118e4902.jpg_e600.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "实用高级感节日礼物（香氛/小家电）",
+        "link": "https://s.taobao.com/search?q=实用高级感节日礼物",
+        "price": "约78-199元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "节日礼物榜单热销，实用+高级感受女性用户欢迎",
+        "goodKeywords": [
+          "高级感",
+          "实用",
+          "包装好"
+        ],
+        "badKeywords": [
+          "香味淡"
+        ],
+        "match": true,
+        "matchReason": "节日送礼体面合宜，价格适中",
+        "image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i1/2207545631602/O1CN01CFTAjA1NhlW7gDj3N_!!4611686018427380594-0-item_pic.jpg_360x360q90.jpg_.webp"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
