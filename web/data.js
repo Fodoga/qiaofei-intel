@@ -1,5 +1,440 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-22",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "桂格即食燕麦片礼盒（红黑滋养/桂圆红枣/莲子百合）",
+        "platform": "有赞/淘宝",
+        "price": "约39-69元",
+        "brand": "桂格",
+        "hotReason": "送妈妈/女性长辈的七夕礼品榜单常客，药食同源食材组合，礼盒体面且价格友好",
+        "image": ""
+      },
+      {
+        "name": "欧莱雅玻色因水乳精华礼盒",
+        "platform": "有赞/淘宝",
+        "price": "约199-399元",
+        "brand": "欧莱雅",
+        "hotReason": "七夕送长辈/女友礼盒热销，抗老淡纹提亮，品牌知名度高，体面合宜",
+        "image": ""
+      },
+      {
+        "name": "环球旅行香水礼盒（10种城市香）",
+        "platform": "淘宝",
+        "price": "约59-99元",
+        "brand": "小众香氛",
+        "hotReason": "七夕礼物清单高频推荐，多香型组合性价比高，适合送礼",
+        "image": ""
+      },
+      {
+        "name": "齿根倒圆工艺檀木梳礼盒",
+        "platform": "淘宝/京东",
+        "price": "约49-129元",
+        "brand": "谭木匠/金丝檀木",
+        "hotReason": "七夕送女友/妈妈礼物清单推荐，精致礼盒包装，实用有心意",
+        "image": ""
+      },
+      {
+        "name": "荣事达DZG1523宿舍小电锅",
+        "platform": "淘宝",
+        "price": "约59-99元",
+        "brand": "荣事达",
+        "hotReason": "开学季宿舍好物高频推荐，低功率适配宿舍，学生党性价比之选",
+        "image": ""
+      },
+      {
+        "name": "usmile扫振电动牙刷",
+        "platform": "淘宝/京东",
+        "price": "约184元",
+        "brand": "usmile",
+        "hotReason": "开学季好物清单推荐，学生党入门电动牙刷，功能全面",
+        "image": ""
+      },
+      {
+        "name": "西圣PB S半固态充电宝",
+        "platform": "淘宝",
+        "price": "约99-159元",
+        "brand": "西圣",
+        "hotReason": "开学季好物推荐，可上飞机，学生党刚需",
+        "image": ""
+      },
+      {
+        "name": "飞利浦国AA级护眼台灯",
+        "platform": "京东",
+        "price": "约199-399元",
+        "brand": "飞利浦",
+        "hotReason": "开学季学生书桌标配，国AA级认证护眼，大牌背书",
+        "image": ""
+      },
+      {
+        "name": "药食同源草本茶（紫苏饮/寒湿膏方）",
+        "platform": "淘宝",
+        "price": "约29-79元",
+        "brand": "羊爸爸等",
+        "hotReason": "药食同源养生水赛道热销，祛湿健脾需求旺盛，夏季祛湿温养季契合",
+        "image": ""
+      },
+      {
+        "name": "中式养生水（红豆薏米/枸杞红枣/五黑）",
+        "platform": "淘宝/拼多多",
+        "price": "约19-49元",
+        "brand": "多品牌",
+        "hotReason": "魔镜洞察数据显示红豆薏米枸杞红枣为热门成分，养生水销量破亿",
+        "image": ""
+      },
+      {
+        "name": "小米米家空气炸锅",
+        "platform": "京东/淘宝",
+        "price": "约199-299元",
+        "brand": "小米米家",
+        "hotReason": "高性价比小家电推荐，智能便捷，提升生活质量",
+        "image": ""
+      },
+      {
+        "name": "海尔入门款小家电（加湿器/体脂秤）",
+        "platform": "京东",
+        "price": "约79-199元",
+        "brand": "海尔",
+        "hotReason": "2026入门款家电品牌推荐，售后兜底稳妥，性价比高",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿温养·开学季实用好物",
+      "reason": "盛夏湿热交蒸，祛湿健脾类药食同源茶饮与食补需求旺盛；同时开学季临近，学生党宿舍小家电、护眼台灯、充电宝等实用好物性价比高，契合县城女性为家人购置的场景",
+      "zones": [
+        {
+          "zone": "祛湿温养食补专区",
+          "products": [
+            "桂格即食燕麦片礼盒",
+            "药食同源草本茶（紫苏饮/寒湿膏方）",
+            "中式养生水（红豆薏米/枸杞红枣）"
+          ]
+        },
+        {
+          "zone": "开学季宿舍好物专区",
+          "products": [
+            "荣事达DZG1523宿舍小电锅",
+            "usmile扫振电动牙刷",
+            "西圣PB S半固态充电宝",
+            "飞利浦国AA级护眼台灯"
+          ]
+        },
+        {
+          "zone": "体面送礼专区",
+          "products": [
+            "欧莱雅玻色因水乳精华礼盒",
+            "环球旅行香水礼盒",
+            "齿根倒圆工艺檀木梳礼盒"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "桂格即食燕麦片礼盒（红黑滋养）",
+          "platform": "淘宝",
+          "price": "约39-69元",
+          "brand": "桂格",
+          "shipping": "48小时内",
+          "reason": "送妈妈/长辈体面礼盒，药食同源食材组合，价格友好，复购高",
+          "image": "https://img.youzigifts.com/Upload/Img102/105706-726305021209953-5108359.jpg?_uptime=20250208183828"
+        },
+        {
+          "name": "荣事达DZG1523宿舍小电锅",
+          "platform": "淘宝",
+          "price": "约59-99元",
+          "brand": "荣事达",
+          "shipping": "48小时内",
+          "reason": "开学季刚需，低功率适配宿舍，学生党性价比之选",
+          "image": "https://down-my.img.susercontent.com/file/my-11134207-7rasg-m583us7badbf37"
+        },
+        {
+          "name": "飞利浦国AA级护眼台灯",
+          "platform": "京东",
+          "price": "约199-399元",
+          "brand": "飞利浦",
+          "shipping": "48小时内",
+          "reason": "开学季学生书桌标配，大牌护眼认证，家长购置意愿强",
+          "image": "https://imgservice.suning.cn/uimg1/b2c/image/AUdY1DavA6a1GF12iU-ltQ.jpg"
+        },
+        {
+          "name": "欧莱雅玻色因水乳精华礼盒",
+          "platform": "淘宝",
+          "price": "约199-399元",
+          "brand": "欧莱雅",
+          "shipping": "48小时内",
+          "reason": "七夕/送长辈体面礼盒，品牌知名度高，抗老淡纹需求旺",
+          "image": "https://img.youzigifts.com/pic/107/B/468.jpg?_uptime=20261023102246"
+        },
+        {
+          "name": "药食同源草本茶（紫苏饮/寒湿膏方）",
+          "platform": "淘宝",
+          "price": "约29-79元",
+          "brand": "羊爸爸等",
+          "shipping": "48小时内",
+          "reason": "夏季祛湿温养季契合，药食同源赛道热销，复购高",
+          "image": "https://img.alicdn.com/imgextra/i2/2218649365987/O1CN01cw2mLD1u66Oymydg3_!!4611686018427383267-0-item_pic.jpg_300x300q50.jpg_.webp"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "淘宝",
+        "name": "桂格即食燕麦片礼盒（红黑滋养/桂圆红枣/莲子百合）",
+        "link": "https://s.taobao.com/search?q=桂格即食燕麦片礼盒",
+        "price": "约39-69元",
+        "brand": "桂格",
+        "shipping": "48小时内",
+        "hotReason": "送妈妈/女性长辈礼品榜单常客，药食同源食材组合，礼盒体面价格友好",
+        "goodKeywords": [
+          "礼盒体面",
+          "食材丰富",
+          "送长辈合适",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "包装易压"
+        ],
+        "match": true,
+        "matchReason": "契合送长辈与养生食补场景，价格敏感友好",
+        "image": "https://img.youzili.com/pic/106/B/356a.jpg?_uptime=20240825102307"
+      },
+      {
+        "platform": "淘宝",
+        "name": "欧莱雅玻色因水乳精华礼盒",
+        "link": "https://s.taobao.com/search?q=欧莱雅玻色因水乳精华礼盒",
+        "price": "约199-399元",
+        "brand": "欧莱雅",
+        "shipping": "48小时内",
+        "hotReason": "七夕送长辈/女友礼盒热销，抗老淡纹提亮，品牌知名度高",
+        "goodKeywords": [
+          "品牌靠谱",
+          "礼盒精致",
+          "抗老淡纹",
+          "送人有面子"
+        ],
+        "badKeywords": [
+          "价格偏高"
+        ],
+        "match": true,
+        "matchReason": "体面送礼与天然护肤个护方向，品牌背书强",
+        "image": "https://img.youzigifts.com/pic/107/B/468.jpg?_uptime=20261023102246"
+      },
+      {
+        "platform": "淘宝",
+        "name": "环球旅行香水礼盒（10种城市香）",
+        "link": "https://s.taobao.com/search?q=环球旅行香水礼盒",
+        "price": "约59-99元",
+        "brand": "小众香氛",
+        "shipping": "48小时内",
+        "hotReason": "七夕礼物清单高频推荐，多香型组合性价比高",
+        "goodKeywords": [
+          "香味多样",
+          "包装好看",
+          "送礼合适",
+          "价格实惠"
+        ],
+        "badKeywords": [
+          "留香短"
+        ],
+        "match": true,
+        "matchReason": "节日送礼场景，价格友好，体面合宜",
+        "image": "https://img.alicdn.com/imgextra/i4/4131772754/O1CN01SHcd0W1WDNs0CV12g_!!4131772754.png"
+      },
+      {
+        "platform": "京东",
+        "name": "齿根倒圆工艺檀木梳礼盒",
+        "link": "https://s.taobao.com/search?q=檀木梳礼盒",
+        "price": "约49-129元",
+        "brand": "谭木匠/金丝檀木",
+        "shipping": "48小时内",
+        "hotReason": "七夕送女友/妈妈礼物清单推荐，精致礼盒包装，实用有心意",
+        "goodKeywords": [
+          "梳齿圆润",
+          "礼盒大气",
+          "送妈妈合适",
+          "做工精细"
+        ],
+        "badKeywords": [
+          "易断"
+        ],
+        "match": true,
+        "matchReason": "送长辈/女友体面礼品，实用且价格友好",
+        "image": "https://cdn2.huarenstore.com/media/1200/catalog/product/c/4/c40400000068-05.jpg.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "荣事达DZG1523宿舍小电锅",
+        "link": "https://s.taobao.com/search?q=荣事达DZG1523宿舍小电锅",
+        "price": "约59-99元",
+        "brand": "荣事达",
+        "shipping": "48小时内",
+        "hotReason": "开学季宿舍好物高频推荐，低功率适配宿舍，学生党性价比之选",
+        "goodKeywords": [
+          "功率合适",
+          "煮面方便",
+          "性价比高",
+          "宿舍可用"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "开学季实用小家电，契合为家人购置场景",
+        "image": "https://down-my.img.susercontent.com/file/my-11134207-7rasg-m583us7badbf37"
+      },
+      {
+        "platform": "淘宝",
+        "name": "usmile扫振电动牙刷",
+        "link": "https://s.taobao.com/search?q=usmile扫振电动牙刷",
+        "price": "约184元",
+        "brand": "usmile",
+        "shipping": "48小时内",
+        "hotReason": "开学季好物清单推荐，学生党入门电动牙刷，功能全面",
+        "goodKeywords": [
+          "清洁力强",
+          "续航久",
+          "颜值高",
+          "入门友好"
+        ],
+        "badKeywords": [
+          "刷头贵"
+        ],
+        "match": true,
+        "matchReason": "开学季个护小家电，品牌知名度高",
+        "image": "https://usmile.oss-cn-shenzhen.aliyuncs.com/uploads/image/20240920/61fe2ea08eb9e39adca7f13a59739e4d.png"
+      },
+      {
+        "platform": "淘宝",
+        "name": "西圣PB S半固态充电宝",
+        "link": "https://s.taobao.com/search?q=西圣PB+S充电宝",
+        "price": "约99-159元",
+        "brand": "西圣",
+        "shipping": "48小时内",
+        "hotReason": "开学季好物推荐，可上飞机，学生党刚需",
+        "goodKeywords": [
+          "可上飞机",
+          "充电快",
+          "便携",
+          "容量足"
+        ],
+        "badKeywords": [
+          "略重"
+        ],
+        "match": true,
+        "matchReason": "开学季实用数码配件，性价比高",
+        "image": "https://xqimg.imedao.com/19cc116d8ec6b5753fd00248.jpeg"
+      },
+      {
+        "platform": "京东",
+        "name": "飞利浦国AA级护眼台灯",
+        "link": "https://s.taobao.com/search?q=飞利浦护眼台灯国AA级",
+        "price": "约199-399元",
+        "brand": "飞利浦",
+        "shipping": "48小时内",
+        "hotReason": "开学季学生书桌标配，国AA级认证护眼，大牌背书",
+        "goodKeywords": [
+          "护眼效果好",
+          "光线均匀",
+          "大牌靠谱",
+          "无频闪"
+        ],
+        "badKeywords": [
+          "价格偏高"
+        ],
+        "match": true,
+        "matchReason": "开学季家长购置刚需，品牌背书强",
+        "image": "https://imgservice.suning.cn/uimg1/b2c/image/AUdY1DavA6a1GF12iU-ltQ.jpg"
+      },
+      {
+        "platform": "淘宝",
+        "name": "药食同源草本茶（紫苏饮/寒湿膏方）",
+        "link": "https://s.taobao.com/search?q=药食同源草本茶紫苏饮",
+        "price": "约29-79元",
+        "brand": "羊爸爸等",
+        "shipping": "48小时内",
+        "hotReason": "药食同源养生水赛道热销，祛湿健脾需求旺盛，夏季祛湿温养季契合",
+        "goodKeywords": [
+          "祛湿健脾",
+          "口感好",
+          "独立包装",
+          "复购高"
+        ],
+        "badKeywords": [
+          "味道偏淡"
+        ],
+        "match": true,
+        "matchReason": "养生食补方向，契合祛湿温养季与女性健康需求",
+        "image": "https://img.alicdn.com/imgextra/i2/2218649365987/O1CN01cw2mLD1u66Oymydg3_!!4611686018427383267-0-item_pic.jpg_300x300q50.jpg_.webp"
+      },
+      {
+        "platform": "拼多多",
+        "name": "中式养生水（红豆薏米/枸杞红枣/五黑）",
+        "link": "https://mobile.yangkeduo.com/search_result.html?search_key=中式养生水",
+        "price": "约19-49元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "魔镜洞察数据显示红豆薏米枸杞红枣为热门成分，养生水销量破亿",
+        "goodKeywords": [
+          "祛湿",
+          "方便即饮",
+          "价格实惠",
+          "口感清爽"
+        ],
+        "badKeywords": [
+          "偏甜"
+        ],
+        "match": true,
+        "matchReason": "药食同源养生食补，价格敏感友好，复购高",
+        "image": "https://img.21jingji.com/uploadfile/cover/20240713/1720880485477222.png"
+      },
+      {
+        "platform": "京东",
+        "name": "小米米家空气炸锅",
+        "link": "https://s.taobao.com/search?q=小米米家空气炸锅",
+        "price": "约199-299元",
+        "brand": "小米米家",
+        "shipping": "48小时内",
+        "hotReason": "高性价比小家电推荐，智能便捷，提升生活质量",
+        "goodKeywords": [
+          "操作简单",
+          "少油健康",
+          "颜值高",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "容量偏小"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的家居小家电，品牌知名度高",
+        "image": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/C2BE6C2953E3304DC6F92AA9F0637779.jpg"
+      },
+      {
+        "platform": "京东",
+        "name": "海尔入门款小家电（加湿器/体脂秤）",
+        "link": "https://s.taobao.com/search?q=海尔加湿器体脂秤",
+        "price": "约79-199元",
+        "brand": "海尔",
+        "shipping": "48小时内",
+        "hotReason": "2026入门款家电品牌推荐，售后兜底稳妥，性价比高",
+        "goodKeywords": [
+          "售后靠谱",
+          "性价比高",
+          "实用",
+          "品牌放心"
+        ],
+        "badKeywords": [
+          "功能基础"
+        ],
+        "match": true,
+        "matchReason": "平价实用小家电，契合县城家庭购置需求",
+        "image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2219191597390/O1CN01Z9ROzl4dNZF1chua_!!2219191597390-0-C2M.jpg_360x360q90.jpg_.webp"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
