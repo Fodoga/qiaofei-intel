@@ -1,5 +1,262 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-23",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "药食同源草本茶（紫苏饮/寒湿膏方）",
+        "platform": "淘宝",
+        "price": "约29-59元",
+        "brand": "羊爸爸等",
+        "hotReason": "淘宝海外药食同源草本茶榜单热销，祛湿赛道持续升温，夏季祛湿需求旺盛",
+        "image": ""
+      },
+      {
+        "name": "中式养生水（红豆薏米/枸杞红枣/五黑）",
+        "platform": "拼多多",
+        "price": "约19-39元",
+        "brand": "多品牌",
+        "hotReason": "魔镜洞察数据显示红豆薏米枸杞红枣为中式养生水热门成分，夏季祛湿解暑刚需",
+        "image": ""
+      },
+      {
+        "name": "usmile扫振电动牙刷",
+        "platform": "淘宝",
+        "price": "约184元",
+        "brand": "usmile",
+        "hotReason": "开学季好物清单推荐，学生党入门电动牙刷热门选择",
+        "image": ""
+      },
+      {
+        "name": "西圣PB S半固态充电宝",
+        "platform": "淘宝",
+        "price": "约100-150元",
+        "brand": "西圣",
+        "hotReason": "开学季好物清单TOP3推荐，学生党高频使用数码配件",
+        "image": ""
+      },
+      {
+        "name": "飞利浦国AA级护眼台灯",
+        "platform": "京东",
+        "price": "约199-399元",
+        "brand": "飞利浦",
+        "hotReason": "开学季学生书桌标配，国AA级认证护眼大牌",
+        "image": ""
+      },
+      {
+        "name": "荣事达DZG1523宿舍小电锅",
+        "platform": "淘宝",
+        "price": "约59-99元",
+        "brand": "荣事达",
+        "hotReason": "开学季住校生刚需小家电，功率适配宿舍，性价比高",
+        "image": ""
+      },
+      {
+        "name": "西圣高速挂腰小风扇",
+        "platform": "淘宝",
+        "price": "约50-100元",
+        "brand": "西圣",
+        "hotReason": "开学季好物推荐，夏季便携降温刚需",
+        "image": ""
+      },
+      {
+        "name": "智能扫地机器人（入门款）",
+        "platform": "京东",
+        "price": "约599-999元",
+        "brand": "小米米家等",
+        "hotReason": "高性价比小家电推荐，智能化便捷化小家电销量大幅增长",
+        "image": ""
+      },
+      {
+        "name": "空气炸锅",
+        "platform": "京东",
+        "price": "约199-399元",
+        "brand": "美的/小米米家",
+        "hotReason": "2026小家电选购指南热门品类，年轻家庭提升生活质量首选",
+        "image": ""
+      },
+      {
+        "name": "女性私护精油（番红花私护精油）",
+        "platform": "淘宝",
+        "price": "约39.9元",
+        "brand": "保丽奈等",
+        "hotReason": "淘宝女性健康甄选热卖，私护精油类非棉品需求上升",
+        "image": ""
+      },
+      {
+        "name": "折叠晴雨伞",
+        "platform": "拼多多",
+        "price": "约19-39元",
+        "brand": "多品牌",
+        "hotReason": "开学季宿舍好物清单推荐，南方天气阴晴不定必备",
+        "image": ""
+      },
+      {
+        "name": "大容量水杯",
+        "platform": "淘宝",
+        "price": "约29-59元",
+        "brand": "多品牌",
+        "hotReason": "开学季好物清单推荐，教室自习室随时补水",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿·开学焕新·家人关怀周",
+      "reason": "12月底正值盛夏祛湿需求高峰，同时开学季临近，学生党刚需小家电与收纳好物热销；兼顾送长辈父母的养生食补与体面礼品，契合三四线县城女性主力决策人群的性价比与实用需求。",
+      "zones": [
+        {
+          "zone": "祛湿温养·药食同源专区",
+          "products": [
+            "红豆薏米芡实茶（独立茶包）",
+            "陈皮茯苓山药粉",
+            "药食同源草本茶（紫苏饮/寒湿膏方）"
+          ]
+        },
+        {
+          "zone": "开学焕新·宿舍实用小家电",
+          "products": [
+            "荣事达DZG1523宿舍小电锅",
+            "usmile扫振电动牙刷",
+            "西圣PB S半固态充电宝",
+            "飞利浦国AA级护眼台灯"
+          ]
+        },
+        {
+          "zone": "家人关怀·体面礼品专区",
+          "products": [
+            "桂圆红枣莲子百合汤料包",
+            "智能颈椎按摩仪",
+            "永生花香皂花礼盒"
+          ]
+        }
+      ],
+      "topPicks": []
+    },
+    "products": [
+      {
+        "platform": "淘宝",
+        "name": "西圣高速挂腰小风扇",
+        "link": "https://s.taobao.com/search?q=西圣高速挂腰小风扇",
+        "price": "约50-100元",
+        "brand": "西圣",
+        "shipping": "48小时内",
+        "hotReason": "开学季好物推荐，夏季便携降温刚需，挂腰设计解放双手",
+        "goodKeywords": [
+          "风力大",
+          "便携",
+          "续航久"
+        ],
+        "badKeywords": [
+          "噪音略大"
+        ],
+        "match": true,
+        "matchReason": "夏季便携降温小家电，学生党与户外人群实用",
+        "image": "https://am.zdmimg.com/202507/09/686e66e29ffbe933.jpg_e1080.jpg"
+      },
+      {
+        "platform": "京东",
+        "name": "智能扫地机器人（入门款）",
+        "link": "https://s.taobao.com/search?q=智能扫地机器人入门款",
+        "price": "约599-999元",
+        "brand": "小米米家等",
+        "shipping": "48小时内",
+        "hotReason": "高性价比小家电推荐，智能化便捷化小家电销量大幅增长，解放双手提升生活质量",
+        "goodKeywords": [
+          "解放双手",
+          "清洁力强",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "噪音大"
+        ],
+        "match": true,
+        "matchReason": "提升生活质量的家居小家电，入门款价格友好",
+        "image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i4/2210217913199/O1CN01vb0EsB1ZVC2pgNl1O_!!2210217913199.jpg_360x360q90.jpg_.webp"
+      },
+      {
+        "platform": "京东",
+        "name": "空气炸锅",
+        "link": "https://s.taobao.com/search?q=空气炸锅",
+        "price": "约199-399元",
+        "brand": "美的/小米米家",
+        "shipping": "48小时内",
+        "hotReason": "2026小家电选购指南热门品类，年轻家庭提升生活质量首选，健康少油烹饪",
+        "goodKeywords": [
+          "少油健康",
+          "操作简单",
+          "容量大"
+        ],
+        "badKeywords": [
+          "清洗略麻烦"
+        ],
+        "match": true,
+        "matchReason": "实用小家电，提升生活质量，家庭场景高频使用",
+        "image": "https://consumer.panasonic.cn/static/upload/image/20230209/1675929012828758.png"
+      },
+      {
+        "platform": "淘宝",
+        "name": "女性私护精油（番红花私护精油）",
+        "link": "https://s.taobao.com/search?q=番红花私护精油",
+        "price": "约39.9元",
+        "brand": "保丽奈等",
+        "shipping": "48小时内",
+        "hotReason": "淘宝女性健康甄选热卖，私护精油类非棉品需求上升，温和护理",
+        "goodKeywords": [
+          "温和不刺激",
+          "滋润",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "香味偏浓"
+        ],
+        "match": true,
+        "matchReason": "女性私护非棉品方向，避开自研品类，价格友好",
+        "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e85b8a%22%20opacity%3D%220.12%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%22288%22%20height%3D%22188%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%23e85b8a%22%20stroke-width%3D%222%22%20opacity%3D%220.5%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22PingFang%20SC%2CMicrosoft%20YaHei%2Csans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%23e85b8a%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%3E%E5%A5%B3%E6%80%A7%E7%A7%81%E6%8A%A4%E7%B2%BE%E6%B2%B9%EF%BC%88%E7%95%AA%E7%BA%A2%E8%8A%B1%E7%A7%81%E6%8A%A4%E7%B2%BE%E6%B2%B9%EF%BC%89%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "platform": "拼多多",
+        "name": "折叠晴雨伞",
+        "link": "https://mobile.yangkeduo.com/search_result.html?search_key=折叠晴雨伞",
+        "price": "约19-39元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "开学季宿舍好物清单推荐，南方天气阴晴不定必备，轻便易携带",
+        "goodKeywords": [
+          "轻便",
+          "防晒",
+          "结实"
+        ],
+        "badKeywords": [
+          "伞骨偏细"
+        ],
+        "match": true,
+        "matchReason": "开学季学生党实用好物，价格敏感友好",
+        "image": "https://syxrf.com/assets/img/products/compact-umbrella.png"
+      },
+      {
+        "platform": "淘宝",
+        "name": "大容量水杯",
+        "link": "https://s.taobao.com/search?q=大容量水杯",
+        "price": "约29-59元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "开学季好物清单推荐，教室自习室随时补水，夏季饮水需求高",
+        "goodKeywords": [
+          "容量大",
+          "便携",
+          "颜值高"
+        ],
+        "badKeywords": [
+          "密封性一般"
+        ],
+        "match": true,
+        "matchReason": "开学季学生党实用好物，夏季补水刚需",
+        "image": "https://img06.weeecdn.com/item/image/643/981/55F6B567E1858D62.jpeg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
