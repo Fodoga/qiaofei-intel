@@ -1,5 +1,231 @@
 window.DASHBOARD_DATA = [
   {
+    "date": "2026-12-25",
+    "season": "盛夏·祛湿温养季",
+    "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
+    "trending": [
+      {
+        "name": "智能扫地机器人（入门款）",
+        "platform": "京东",
+        "price": "约599-999元",
+        "brand": "小米米家/科沃斯入门款",
+        "hotReason": "2026年小家电选购指南显示智能化便捷化产品销量大幅增长，入门款性价比高，适合县城家庭提升生活质量",
+        "image": ""
+      },
+      {
+        "name": "空气炸锅",
+        "platform": "京东",
+        "price": "约199-399元",
+        "brand": "美的/苏泊尔/小米",
+        "hotReason": "2026年最值得入手小家电榜单常客，健康少油烹饪契合女性健康饮食需求，价格敏感友好",
+        "image": ""
+      },
+      {
+        "name": "女性私护精油（番红花私护精油）",
+        "platform": "淘宝",
+        "price": "约39.9元",
+        "brand": "保丽奈等",
+        "hotReason": "淘宝女性健康类目热销，私护精油直播爆款，非棉品私护方向符合选品范围",
+        "image": ""
+      },
+      {
+        "name": "药食同源养生茶（二十四节气茶方）",
+        "platform": "淘宝",
+        "price": "约29-69元",
+        "brand": "同仁堂/南京同仁堂等",
+        "hotReason": "2026年抖音TOP金品榜显示药食同源食品赛道爆发，女性气血养护、祛湿场景需求旺盛",
+        "image": ""
+      },
+      {
+        "name": "桂圆红枣莲子百合汤料包",
+        "platform": "淘宝",
+        "price": "约19-39元",
+        "brand": "方家铺子/燕之坊等",
+        "hotReason": "送长辈女性礼品场景热销，即煮即饮，契合祛湿温养季与送礼需求",
+        "image": ""
+      },
+      {
+        "name": "多功能养生壶",
+        "platform": "淘宝",
+        "price": "约99-199元",
+        "brand": "美的/苏泊尔/小熊",
+        "hotReason": "小家电高性价比代表，煮茶炖汤一机多用，适合家庭日常养生",
+        "image": ""
+      },
+      {
+        "name": "平价收纳好物（桌面/厨房）",
+        "platform": "1688",
+        "price": "低至几元起",
+        "brand": "源头工厂",
+        "hotReason": "1688好物推荐清单显示家居日用收纳清洁神器性价比最直观，支持一件代发48小时发货",
+        "image": ""
+      },
+      {
+        "name": "七夕创意礼物（香氛/实用小家电）",
+        "platform": "淘宝",
+        "price": "约78-200元",
+        "brand": "多品牌",
+        "hotReason": "七夕送礼场景持续热销，实用高级感礼品受女性用户青睐",
+        "image": ""
+      },
+      {
+        "name": "肠道益生菌",
+        "platform": "细莫严选",
+        "price": "约99-199元",
+        "brand": "细莫严选严选品牌",
+        "hotReason": "细莫严选严选全球好货，益生菌类目复购率高，契合女性健康养生需求",
+        "image": ""
+      },
+      {
+        "name": "电压力锅（鸳鸯胆/三格胆）",
+        "platform": "1688",
+        "price": "约150-300元",
+        "brand": "韩派等源头工厂",
+        "hotReason": "1688源头工厂直发，差异化内胆电压力锅受社交电商种草，性价比高",
+        "image": ""
+      }
+    ],
+    "weeklySuggestion": {
+      "theme": "盛夏祛湿温养·家人健康礼",
+      "reason": "盛夏湿气重，女性及长辈祛湿温养需求上升；同时七夕送礼与开学季备货叠加，选品侧重药食同源祛湿茶饮、平价养生小家电与体面实用礼品，兼顾价格敏感与高复购",
+      "zones": [
+        {
+          "zone": "祛湿温养食补专区",
+          "products": [
+            "赤小豆薏米茯苓茶",
+            "陈皮茯苓山药粉",
+            "桂圆红枣莲子百合汤料包",
+            "即食银耳莲子羹"
+          ]
+        },
+        {
+          "zone": "提升生活品质小家电专区",
+          "products": [
+            "多功能养生壶",
+            "智能恒温保温杯垫",
+            "平价空气炸锅",
+            "小型除湿机"
+          ]
+        },
+        {
+          "zone": "体面送礼专区",
+          "products": [
+            "香氛沐浴礼盒",
+            "檀木梳礼盒",
+            "养生茶礼盒",
+            "永生花香皂花礼盒"
+          ]
+        }
+      ],
+      "topPicks": [
+        {
+          "name": "赤小豆薏米茯苓茶（独立茶包）",
+          "platform": "拼多多",
+          "price": "约19-39元",
+          "brand": "同仁堂/南京同仁堂等",
+          "shipping": "48小时内",
+          "reason": "祛湿经典配方，独立茶包方便冲泡，价格敏感友好，复购率高",
+          "image": "https://image.hongmall.cloud/9731f9eb-426d-44e9-bf61-e61ea594e777.png"
+        },
+        {
+          "name": "香氛沐浴礼盒",
+          "platform": "京东",
+          "price": "约99-199元",
+          "brand": "浔至XFINDING等",
+          "shipping": "48小时内",
+          "reason": "体面实用送礼佳选，女性自用或送长辈皆宜，节日场景热销",
+          "image": "https://img.alicdn.com/imgextra/i4/35754451/O1CN01fH1pyhoQSQH2vH2e_!!35754451.jpg"
+        }
+      ]
+    },
+    "products": [
+      {
+        "platform": "拼多多",
+        "name": "赤小豆薏米茯苓茶（独立茶包）",
+        "link": "https://mobile.yangkeduo.com/search_result.html?search_key=赤小豆薏米茯苓茶",
+        "price": "约19-39元",
+        "brand": "同仁堂/南京同仁堂等",
+        "shipping": "48小时内",
+        "hotReason": "祛湿经典配方，拼多多热销，独立茶包方便冲泡，复购率高",
+        "goodKeywords": [
+          "祛湿效果好",
+          "独立包装方便",
+          "性价比高",
+          "口感清淡"
+        ],
+        "badKeywords": [
+          "味道偏淡"
+        ],
+        "match": true,
+        "matchReason": "契合盛夏祛湿温养需求，价格敏感友好，高复购",
+        "image": "https://image.hongmall.cloud/9731f9eb-426d-44e9-bf61-e61ea594e777.png"
+      },
+      {
+        "platform": "京东",
+        "name": "香氛沐浴礼盒",
+        "link": "https://search.jd.com/Search?keyword=香氛沐浴礼盒",
+        "price": "约99-199元",
+        "brand": "浔至XFINDING等",
+        "shipping": "48小时内",
+        "hotReason": "体面实用送礼佳选，女性自用或送长辈皆宜，节日场景热销",
+        "goodKeywords": [
+          "香味持久",
+          "包装精美",
+          "送礼体面",
+          "温和不刺激"
+        ],
+        "badKeywords": [
+          "香味偏浓"
+        ],
+        "match": true,
+        "matchReason": "体面合宜的节日/送礼礼品，契合女性个护需求",
+        "image": "https://img.alicdn.com/imgextra/i4/35754451/O1CN01fH1pyhoQSQH2vH2e_!!35754451.jpg"
+      },
+      {
+        "platform": "京东",
+        "name": "檀木梳礼盒",
+        "link": "https://search.jd.com/Search?keyword=檀木梳礼盒",
+        "price": "约59-129元",
+        "brand": "谭木匠/其他品牌",
+        "shipping": "48小时内",
+        "hotReason": "七夕送礼清单热门，齿根倒圆工艺护理秀发，礼盒包装大气",
+        "goodKeywords": [
+          "做工精致",
+          "礼盒大气",
+          "梳头舒服",
+          "送礼有心意"
+        ],
+        "badKeywords": [
+          "价格略高"
+        ],
+        "match": true,
+        "matchReason": "体面送礼佳品，适合送长辈及女性",
+        "image": "https://img.alicdn.com/imgextra/i2/2216599548286/O1CN01dDhFwm2B52xJPTqAK_!!2216599548286.jpg_q50.jpg_.webp"
+      },
+      {
+        "platform": "淘宝",
+        "name": "永生花香皂花礼盒",
+        "link": "https://s.taobao.com/search?q=永生花香皂花礼盒",
+        "price": "约39-99元",
+        "brand": "多品牌",
+        "shipping": "48小时内",
+        "hotReason": "七夕送礼热销，永生花持久保存，香皂花实用美观",
+        "goodKeywords": [
+          "包装精美",
+          "香味好闻",
+          "送礼体面",
+          "性价比高"
+        ],
+        "badKeywords": [
+          "花型略小"
+        ],
+        "match": true,
+        "matchReason": "节日送礼体面合宜，价格敏感友好",
+        "image": "https://img.alicdn.com/imgextra/i1/2220362031960/O1CN01UXAR5p1QLjMqeoc7G_!!4611686018427380568-0-item_pic.jpg_q50.jpg_.webp"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "season": "盛夏·祛湿温养季",
     "dataSource": "联网搜索聚合说明：非平台官方API逐条爬取，价格/链接/发货时效以平台最新页面为准，上架前需人工复核；已避开俏妃自研品类",
